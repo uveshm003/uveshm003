@@ -58,6 +58,7 @@ When I'm not coding, I'm usually writing or reading philosophy. I also enjoy lea
   <img src="https://img.shields.io/badge/Hardware_%26_BLE-8E3B8A?style=flat-square&logo=bluetooth&logoColor=white" alt="Hardware and BLE" />
   <img src="https://img.shields.io/badge/Open_source-C98A12?style=flat-square&logo=git&logoColor=white" alt="Open source" />
   <img src="https://img.shields.io/badge/AI--assisted_development-0B1F2A?style=flat-square&logo=claude&logoColor=white" alt="AI-assisted development" />
+  <img src="https://img.shields.io/badge/Mentoring-5B6470?style=flat-square" alt="Mentoring" />
 </p>
 
 ## ⭐ Notable work
@@ -73,28 +74,42 @@ When I'm not coding, I'm usually writing or reading philosophy. I also enjoy lea
     <td align="center"><b>50</b><br/><sub>instrument settings<br/>updated over BLE</sub></td>
     <td align="center"><b>4</b><br/><sub>transports: BLE,<br/>Wi-Fi, LAN, serial</sub></td>
     <td align="center"><b>3</b><br/><sub>platforms from<br/>one codebase</sub></td>
+    <td align="center"><b>5</b><br/><sub>older apps merged into<br/>SyncIT Lite and Plus</sub></td>
     <td align="center"><b>25–30</b><br/><sub>person team in<br/>3 countries</sub></td>
   </tr>
 </table>
 
-[Sensit](https://sensit-tech.com/gas-leak-detection-software/) has made gas-detection instruments for utilities, firefighters and hazmat teams for over 40 years. SyncIT is its next-generation instrument management platform, consolidating several older Sensit applications into one cross-platform product.
+[Sensit](https://sensit-tech.com/gas-leak-detection-software/) has made gas-detection instruments for utilities, firefighters and hazmat teams for over 40 years. SyncIT is its next-generation instrument management platform. It replaced 5 older Sensit apps, with all their functions consolidated into SyncIT Lite and SyncIT Plus.
 
 **My role:** Primary developer, working with a 25–30 person team across software, firmware, hardware, QA, project management and marketing in Ahmedabad, Valparaiso (Indiana, USA) and Bolzano (Italy).
 
 **What I did**
 - Took SyncIT from a proof of concept to a production-ready MVP, and kept evolving it through new features, architectural improvements and client-driven changes.
 - Structured it as a Melos monorepo with two product variants: SyncIT Lite (offline-first, for field evaluation) and SyncIT Plus (cloud sync, advanced reporting and premium integrations), built on a shared core package and a dedicated log-parsing SDK.
+- Retired 5 older apps and moved all their functions into SyncIT Lite and Plus.
 - Built the device communication modules: BLE for gas-detection instruments, and Wi-Fi, LAN and serial for calibration stations, covering log download, parsing, visualization, firmware update workflows and multi-format export.
+- Built the offline-first ObjectBox store with two-way cloud sync and automatic reconciliation on reconnect, so the app keeps working in low-connectivity field environments.
+- Built the data-heavy screens on top of it: real-time charts, Gantt timeline views and multi-template report generation.
 - Improved app performance by about 30–35% by optimizing the database schema and queries.
 - Reworked the app's UI, navigation flow and data visualization, creating wireframes with the engineering manager.
 - Built Windows-scheduled reporting for LAN-connected devices, with customizable export configurations.
 
 **Beyond the code**
 - **Spotted a production bottleneck and removed it.** I suggested and built a settings application for three instruments, with an automated BLE update flow across 50 settings. Working with the firmware team, this cut manual production effort by about 99%.
-- **Own releases on every platform**, from build generation and versioning to packaging and distribution.
+- **Own releases on all three platforms**, from build generation and versioning to packaging and distribution, with Azure DevOps in the toolchain.
 - **Work across six disciplines in three countries**, so a lot of the job is turning firmware, hardware and QA needs into app changes.
+- **Keep delivery organised in Wrike.** I create tasks, size them, distribute them across the team and track them through to release, working with the project manager and engineering manager.
+- **Mentor juniors and colleagues** on the codebase and help them get unblocked.
 
-**Stack:** Flutter · Dart · Melos · ObjectBox · BLE · Wi-Fi, LAN and serial · n8n · Claude Code
+**Stack:** Flutter · Dart · Melos · ObjectBox · BLE · Wi-Fi, LAN and serial · Azure DevOps CI/CD · Wrike · n8n · Claude Code
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square" alt="Azure DevOps" />
+  <img src="https://img.shields.io/badge/Wrike-08CF5D?style=flat-square" alt="Wrike" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/Mentoring_%26_task_planning-C98A12?style=flat-square" alt="Mentoring and task planning" />
+</p>
 
 ```mermaid
 flowchart LR
@@ -104,7 +119,7 @@ flowchart LR
     NET[Wi-Fi · LAN · serial]
     SDK[Log-parsing SDK]
     CORE[Shared core package<br/>Melos monorepo]
-    DB[(ObjectBox)]
+    DB[(ObjectBox<br/>offline-first)]
     CLOUD[(Cloud sync)]
     LITE[SyncIT Lite<br/>offline-first]
     PLUS[SyncIT Plus<br/>reporting · integrations]
@@ -318,8 +333,10 @@ Payload CMS · Cloudflare Workers · Turborepo · Socket.IO
 **Databases and tools**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,git,github,githubactions,figma&perline=7" alt="Databases and tools" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,git,github,githubactions,azure,figma&perline=8" alt="Databases and tools" />
 </p>
+
+Azure DevOps CI/CD · Wrike · Multi-platform release pipelines (Android, iOS, Windows)
 
 **AI-assisted development**
 
