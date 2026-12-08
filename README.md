@@ -4,6 +4,7 @@
   RULE: every claim is a number or a link. If it can't be checked (closed-source work), say so.
   VOICE: first person, plain, a little playful. No emoji on headings (only in "Right now"),
          no bold slogans at the start of bullets, no em dashes.
+  ONE OWN APP: feature Anchor only. Never show Anchor and Unreel together (user rule, 8 Dec 2026).
   Positioning (job search, from Nov 2026): Flutter and native Android engineer who owns features.
   The hardware work stays, but it's never the headline.
 
@@ -81,10 +82,6 @@ Money has moved through a fair bit of what I've built: RevenueCat subscriptions 
 A focus app you can't cheat on from the couch. You start a focus mode by tapping your phone on an NFC sticker or a QR code, and the only way out is to get up and tap it again.
 
 [v0.2.0](https://github.com/uveshm003/anchor-android/releases) is out as a pre-release. Under the hood it's Kotlin and Jetpack Compose across 27 Gradle modules, with 240+ tests, including Roborazzi screenshot tests. It has no INTERNET permission at all, and [a build check](https://github.com/uveshm003/anchor-android/blob/main/build-logic/convention/src/main/kotlin/io/github/uveshm003/anchor/buildlogic/NoInternetPermission.kt) fails CI if a dependency ever sneaks one in. I wrote [the brief](https://github.com/uveshm003/anchor-android/blob/main/docs/PROJECT_BRIEF.md) before the code, and [11 decision records](https://github.com/uveshm003/anchor-android/tree/main/docs/adr) explain the big calls.
-
-### [Unreel](https://github.com/uveshm003/unreel-android)
-
-Block the feed, not the app. Unreel stops Instagram Reels and YouTube Shorts while DMs, search and normal videos keep working. It's early days: the brief and roadmap are public, and the first features are in review.
 
 ### Smaller things
 
@@ -177,7 +174,6 @@ I fix bugs in the Dart, Flutter and Kotlin libraries I use, and sometimes in one
 - 🎯 Looking for a product or feature ownership role in Flutter or native Android.
 - 🔬 Reading Flutter's framework code for fun, and I have a few PRs open in flutter/flutter.
 - ⚓ Adding automatic modes to Anchor, so focus can start on a schedule, on a Wi-Fi network or when a Bluetooth device connects.
-- 🎞️ Teaching Unreel to tell a Reel from a DM.
 - 🔧 Keeping a few dozen open PRs moving upstream.
 - 🤖 Building small tools around Claude Code, which I use every day.
 - ✍️ Writing about Flutter, how I build software, and now and then philosophy.
