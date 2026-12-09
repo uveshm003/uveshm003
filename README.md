@@ -2,77 +2,79 @@
   Uvesh Menpur · GitHub profile README (github.com/uveshm003/uveshm003)
 
   RULE: every claim is a number or a link. If it can't be checked (closed-source work), say so.
-  VOICE: first person, plain, a little playful. No emoji on headings (only in "Right now"),
-         no bold slogans at the start of bullets, no em dashes.
+  VOICE: written the way Uvesh writes. First person, short and direct, "&" is fine, a little playful.
+         Emoji: one per "##" heading plus the "Right now" list, nothing more (user, 9 Dec 2026).
+         No bold slogans at the start of bullets, no em dashes.
   ONE OWN APP: feature Anchor only. Never show Anchor and Unreel together (user rule, 8 Dec 2026).
   Positioning (job search, from Nov 2026): Flutter and native Android engineer who owns features.
   The hardware work stays, but it's never the headline.
 
+  CHARTS
+    - assets/numbers-*.svg and assets/oss-*.svg are built by assets/charts.py. Change the numbers
+      there, run `python3 assets/charts.py`, and commit the SVGs. Light and dark versions are
+      picked by the <picture> tags. The colours are checked for contrast and colour blindness.
+
   MAINTENANCE
     - The two PR badges count themselves (shields.io issue search).
-    - "35+" and "20+" and the "All merged PRs" list don't. Regenerate the list from:
+    - "35+", "23 projects", the language split and the "All merged PRs" list don't. Regenerate from:
         gh search prs --author uveshm003 --merged --limit 300 --json url,title,repository -- -user:uveshm003
     - Anchor numbers (modules, tests, decision records) come from its repo.
     - Update "Numbers last checked" at the bottom when you change a number.
-    - When the job search ends, remove the "Currently looking for" line, the first "Right now" item
+    - When the job search ends, remove the "Open to" line, the first "Right now" item
       and the first sentence of "Say hi".
     - The previous README is kept in archive/.
 -->
 
 # Hi, I'm Uvesh 👋
 
-I build Flutter and native Android apps, and I like owning a feature the whole way: working out what to build, building it, shipping it, then checking the numbers to see if it actually worked.
+I build Flutter & native Android apps, and I like owning a feature end to end. Deciding what to build, shipping it, then going back to check if it actually worked.
 
-By day I'm the primary developer of SyncIT at Halma India, a cross-platform Flutter app I took from proof of concept to production. Before that I shipped 12+ subscription apps across five platforms. In my own time I build Android apps in Kotlin and Compose, and fix bugs in the open-source libraries I use.
+Currently I'm the primary developer of SyncIT at Halma India, which I took from a proof of concept to production. Before that I shipped 12+ subscription apps on five platforms. In my free time I build Android apps in Kotlin & Compose, and fix bugs in the open-source libraries I use.
 
-**Currently looking for** a product or feature ownership role on a mobile team (Flutter, native Android, or both). Bengaluru, Hyderabad, Pune, Mumbai, Ahmedabad or remote.
+**Open to** product or feature ownership roles on a mobile team (Flutter, native Android or both). Bengaluru, Hyderabad, Pune, Mumbai, Ahmedabad or remote.
 
 [Email](mailto:uveshmenpur.03@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammaduvesh/) · [Portfolio](https://uveshm003.github.io/)
 
-## By the numbers
+## 📊 By the numbers
 
-| | |
-| --- | --- |
-| **35+** | PRs merged into 20+ open-source projects, including GRDB.swift, dart_style, Riverpod and OpenTelemetry Kotlin. [Every one is public.](https://github.com/search?q=author%3Auveshm003+is%3Apr+is%3Amerged+-user%3Auveshm003&type=pullrequests) |
-| **5 → 1** | Older apps at Sensit retired and replaced by SyncIT. |
-| **12+** | Subscription apps shipped at Kaymatech, averaging 4,000 to 5,000 installs each. |
-| **5–6%** | Premium conversion across those apps. |
-| **~99%** | Less manual production work, thanks to a settings tool I pitched and built. |
-| **30–35%** | Faster SyncIT after a pass on its database schema and queries. |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg" />
+  <img src="assets/numbers-light.svg" alt="35+ PRs merged upstream across 23 projects. 12+ subscription apps shipped at Kaymatech on five platforms, with 5 to 6% premium conversion. 5 older apps replaced by SyncIT at Halma India. SyncIT 30 to 35% faster after a schema and query rework. About 99% less manual production work from a settings tool I pitched." />
+</picture>
 
-The work numbers come from closed-source projects, so you'll have to take my word for them, or ask me about them.
+<sub>The open-source PRs are [all public](https://github.com/search?q=author%3Auveshm003+is%3Apr+is%3Amerged+-user%3Auveshm003&type=pullrequests). The work numbers come from closed-source apps, so no links for those, but I'm happy to walk you through any of them.</sub>
 
-## Work
+## 💼 Work
 
 ### SyncIT at Halma India (Sensit Technologies)
 
-*2025 to now · Flutter on Android, iOS and Windows · primary developer in a 25–30 person team across India, the USA and Italy*
+*2025 to now · Flutter on Android, iOS & Windows · primary developer in a 25–30 person team across India, the USA & Italy*
 
-[SyncIT](https://sensit-tech.com/gas-leak-detection-software/) connects Sensit's gas-detection instruments to the people who rely on them: utilities, firefighters and hazmat teams. I've worked on it since it was a proof of concept.
+[SyncIT](https://sensit-tech.com/gas-leak-detection-software/) connects Sensit's gas-detection instruments to the utilities, firefighters & hazmat teams who use them. I've been on it since it was just a proof of concept.
 
-- Took it to production and folded 5 older apps into it, as two tiers (Lite and Plus) built from one Melos monorepo.
-- Built the offline-first data layer: an ObjectBox store with two-way cloud sync that catches up when the connection comes back, because field sites rarely have good signal.
-- Made the app 30–35% faster by reworking the schema and queries, then built the heavy screens on top: live charts, Gantt timelines and reports.
-- Noticed production was setting 50 instrument settings by hand, pitched a tool to do it, and built it with the firmware team. Manual effort dropped by about 99%.
-- Run the releases for all three platforms through Azure DevOps, and plan the team's work in Wrike with our project and engineering managers.
-- Brought AI tooling into the team: a custom LLM agent harness, n8n automations, and the BMAD and GSD workflows. I also help juniors find their way around the codebase.
+- Took it to production and replaced 5 older apps with it. Two tiers (Lite & Plus), both built from one Melos monorepo.
+- Built the offline-first data layer. Data lives in ObjectBox on the device and syncs both ways with the cloud once the connection is back, since field sites rarely have good signal.
+- Reworked the schema & queries, which made the app 30–35% faster. Then built the heavy screens on top, like live charts, Gantt timelines & reports.
+- Production used to set 50 instrument settings by hand. I pitched a tool for it, built it with the firmware team, and that manual work dropped by about 99%.
+- I handle releases on all three platforms through Azure DevOps, and plan the team's work in Wrike with our project & engineering managers.
+- Got the team using AI tooling: a custom LLM agent harness, n8n automations, and the BMAD & GSD workflows. I also help juniors find their way around the codebase.
 
 ### Kaymatech
 
-*2025 · Flutter on Android, iOS, macOS, Windows and Linux*
+*2025 · Flutter on Android, iOS, macOS, Windows & Linux*
 
-I shipped 12+ subscription apps across all five platforms, averaging 4,000 to 5,000 installs each with a 5–6% premium conversion rate. The company had no in-app purchase setup for Windows, so I designed one and then built the whole Windows lineup. When RevenueCat added web purchases, I ran the experiment on two of our products.
+Shipped 12+ subscription apps across all five platforms. Each one averaged 4,000 to 5,000 installs, and around 5–6% converted to premium. There was no in-app purchase setup for Windows, so I designed one and then built the whole Windows lineup on it. When RevenueCat added web purchases, I ran the experiment on two of our products.
 
 ### Before that
 
-- **SMX Drives** (freelance, 2026): a rider app for an EV motor controller, with live telemetry, ride modes, diagnostics and over-the-air firmware updates. I built it and shipped it to [Google Play](https://play.google.com/store/apps/details?id=com.smx.app) and the [App Store](https://apps.apple.com/us/app/smx-drives/id6759551598).
-- **Kody Technolabs** (2023 to 2025): TakeProfit, a subscription crypto-analytics app, and the Xandria audiobook MVP, each built in a team of four. Also the Flutter apps for two commercial robots, including [Odigo](https://kodyrobots.com/), which went from GITEX 2024 to LuLu Mall, DLF Mall and Jio World Drive.
+- **SMX Drives** (freelance, 2026): a rider app for an EV motor controller, with live telemetry, ride modes, diagnostics & over-the-air firmware updates. I built it and shipped it on [Google Play](https://play.google.com/store/apps/details?id=com.smx.app) & the [App Store](https://apps.apple.com/us/app/smx-drives/id6759551598).
+- **Kody Technolabs** (2023 to 2025): TakeProfit, a subscription crypto-analytics app, and the Xandria audiobook MVP, both built in teams of four. I also made the Flutter apps for two commercial robots. One of them, [Odigo](https://kodyrobots.com/), went from GITEX 2024 to LuLu Mall, DLF Mall & Jio World Drive.
 
-### Payments, for the fintech folks
+### Payments
 
-Money has moved through a fair bit of what I've built: RevenueCat subscriptions at 5–6% conversion, Windows in-app purchases built from scratch, a web-purchase experiment, server-verified Razorpay payments in [QuickServe](https://github.com/uveshm003/quickserve), and TakeProfit, a subscription product.
+A lot of what I've built has money going through it. RevenueCat subscriptions at 5–6% conversion, Windows in-app purchases built from scratch, the RevenueCat web-purchase experiment, server-verified Razorpay payments in [QuickServe](https://github.com/uveshm003/quickserve) & TakeProfit's subscriptions.
 
-## Things I build on my own
+## 🛠️ Side projects
 
 ### [Anchor](https://github.com/uveshm003/anchor-android)
 
@@ -81,22 +83,27 @@ Money has moved through a fair bit of what I've built: RevenueCat subscriptions 
 
 A focus app you can't cheat on from the couch. You start a focus mode by tapping your phone on an NFC sticker or a QR code, and the only way out is to get up and tap it again.
 
-[v0.2.0](https://github.com/uveshm003/anchor-android/releases) is out as a pre-release. Under the hood it's Kotlin and Jetpack Compose across 27 Gradle modules, with 240+ tests, including Roborazzi screenshot tests. It has no INTERNET permission at all, and [a build check](https://github.com/uveshm003/anchor-android/blob/main/build-logic/convention/src/main/kotlin/io/github/uveshm003/anchor/buildlogic/NoInternetPermission.kt) fails CI if a dependency ever sneaks one in. I wrote [the brief](https://github.com/uveshm003/anchor-android/blob/main/docs/PROJECT_BRIEF.md) before the code, and [11 decision records](https://github.com/uveshm003/anchor-android/tree/main/docs/adr) explain the big calls.
+[v0.2.0](https://github.com/uveshm003/anchor-android/releases) is out as a pre-release. It's Kotlin & Jetpack Compose across 27 Gradle modules, with 240+ tests (Roborazzi screenshot tests included). It doesn't have the INTERNET permission at all, and [a build check](https://github.com/uveshm003/anchor-android/blob/main/build-logic/convention/src/main/kotlin/io/github/uveshm003/anchor/buildlogic/NoInternetPermission.kt) fails CI if any dependency tries to add it. I wrote [the brief](https://github.com/uveshm003/anchor-android/blob/main/docs/PROJECT_BRIEF.md) before any code, and [11 decision records](https://github.com/uveshm003/anchor-android/tree/main/docs/adr) cover the big calls.
 
 ### Smaller things
 
-- [AI Dev Toolkit](https://github.com/uveshm003/ai-dev-toolkit) <img src="https://img.shields.io/github/stars/uveshm003/ai-dev-toolkit?style=flat-square&color=C98A12&label=%E2%98%85" alt="GitHub stars" />: my ranked list of skills, plugins and MCP servers for AI coding agents, with install commands.
-- [QuickServe](https://github.com/uveshm003/quickserve): a home-services marketplace. Flutter app, Spring Boot API, queue-based order dispatch and server-verified payments.
-- [Mosaic](https://github.com/uveshm003/mosaic): the CMS-driven platform behind [my portfolio](https://uveshm003.github.io/), with accessibility and performance checks before every deploy.
-- [Encore](https://github.com/uveshm003/encore): an offline audio studio that strips the vocals on-device so you can sing over the track.
-- Also [Cairn](https://github.com/uveshm003/cairn), [Clearing](https://github.com/uveshm003/clearing), [SpeakUp](https://github.com/uveshm003/speakup) and [DevAccess](https://github.com/uveshm003/devaccess).
+- [AI Dev Toolkit](https://github.com/uveshm003/ai-dev-toolkit) <img src="https://img.shields.io/github/stars/uveshm003/ai-dev-toolkit?style=flat-square&color=C98A12&label=%E2%98%85" alt="GitHub stars" />: my ranked list of skills, plugins & MCP servers for AI coding agents, with install commands.
+- [QuickServe](https://github.com/uveshm003/quickserve): a home-services marketplace. Flutter app, Spring Boot API, queue-based order dispatch & server-verified payments.
+- [Mosaic](https://github.com/uveshm003/mosaic): the CMS-driven platform behind [my portfolio](https://uveshm003.github.io/). Runs accessibility & performance checks before every deploy.
+- [Encore](https://github.com/uveshm003/encore): an offline audio studio. It strips the vocals on-device so you can sing over the track.
+- Also [Cairn](https://github.com/uveshm003/cairn), [Clearing](https://github.com/uveshm003/clearing), [SpeakUp](https://github.com/uveshm003/speakup) & [DevAccess](https://github.com/uveshm003/devaccess).
 
-## Open source
+## 🤝 Open source
 
 <a href="https://github.com/search?q=author%3Auveshm003+is%3Apr+is%3Amerged+-user%3Auveshm003&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3Auveshm003%20is%3Apr%20is%3Amerged%20-user%3Auveshm003&label=merged&color=0E7C6B&labelColor=0B1F2A&style=flat-square" alt="Merged upstream, live count" /></a>
 <a href="https://github.com/search?q=author%3Auveshm003+is%3Apr+is%3Aopen+-user%3Auveshm003&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3Auveshm003%20is%3Apr%20is%3Aopen%20-user%3Auveshm003&label=in%20review&color=8E3B8A&labelColor=0B1F2A&style=flat-square" alt="In review upstream, live count" /></a>
 
-I fix bugs in the Dart, Flutter and Kotlin libraries I use, and sometimes in ones I just like. The routine is always the same: find a confirmed issue, reproduce it on main, fix one thing, add a test. Only merged PRs count here.
+I fix bugs in the Dart, Flutter & Kotlin libraries I use, plus a few I just like. I keep it simple: pick a confirmed issue, reproduce it on main, fix one thing, add a test. Only merged PRs are listed here.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg" />
+  <img src="assets/oss-light.svg" alt="Merged upstream PRs by language: Dart and Flutter 24, Kotlin and Android 8, Go 2, Swift 1. 35 in total." />
+</picture>
 
 | Project | What I fixed |
 | --- | --- |
@@ -161,28 +168,29 @@ I fix bugs in the Dart, Flutter and Kotlin libraries I use, and sometimes in one
 >
 > <sub>munificent · [dart_style#1926](https://github.com/dart-lang/dart_style/pull/1926#pullrequestreview-6121303129)</sub>
 
-## Stack
+
+## 🧰 Stack
 
 - **Flutter:** Dart, BLoC, Riverpod, Freezed, Drift, ObjectBox, Melos, platform channels
-- **Android:** Kotlin, Jetpack Compose, Hilt, Room, WorkManager, coroutines and Flow, NFC, AccessibilityService
+- **Android:** Kotlin, Jetpack Compose, Hilt, Room, WorkManager, coroutines & Flow, NFC, AccessibilityService
 - **Payments:** RevenueCat, Razorpay, Windows in-app purchases
-- **Testing and shipping:** Patrol, Robolectric, Turbine, Roborazzi, detekt, Azure DevOps, GitHub Actions
-- **And some:** Swift, Spring Boot, Next.js, Postgres, Redis, BLE
+- **Testing & shipping:** Patrol, Robolectric, Turbine, Roborazzi, detekt, Azure DevOps, GitHub Actions
+- **Also used:** Swift, Spring Boot, Next.js, Postgres, Redis, BLE
 
-## Right now
+## 🌱 Right now
 
 - 🎯 Looking for a product or feature ownership role in Flutter or native Android.
 - 🔬 Reading Flutter's framework code for fun, and I have a few PRs open in flutter/flutter.
 - ⚓ Adding automatic modes to Anchor, so focus can start on a schedule, on a Wi-Fi network or when a Bluetooth device connects.
 - 🔧 Keeping a few dozen open PRs moving upstream.
-- 🤖 Building small tools around Claude Code, which I use every day.
-- ✍️ Writing about Flutter, how I build software, and now and then philosophy.
-- 🗾 Learning Japanese and French, slowly.
-- 🧩 Writing poems with banned words, and solving Dart puzzles using only method chains. Constraints are fun.
+- 🤖 Building small tools around Claude Code. I use it every day.
+- ✍️ Writing about Flutter, how I build software & sometimes philosophy.
+- 🗾 Learning Japanese & French, slowly.
+- 🧩 Writing poems with banned words & solving Dart puzzles using only method chains.
 
-## Say hi
+## 📫 Say hi
 
-If you're hiring for a mobile role where one person gets to own the feature, I'd like to hear about it. I also take the odd freelance project, and I'm always happy to talk about offline-first apps, subscriptions or building with AI.
+If you're hiring for a mobile role where one person owns the feature, I'd love to hear about it. I also take the odd freelance project. And I'm always up for a chat about offline-first apps, subscriptions or building with AI.
 
 [Email](mailto:uveshmenpur.03@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammaduvesh/) · [Portfolio](https://uveshm003.github.io/)
 
