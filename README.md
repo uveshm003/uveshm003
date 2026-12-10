@@ -9,17 +9,18 @@
   Positioning (job search, from Nov 2026): Flutter and native Android engineer who owns features.
   The hardware work stays, but it's never the headline.
 
-  CHARTS
-    - assets/numbers-*.svg and assets/oss-*.svg are built by assets/charts.py. Change the numbers
-      there, run `python3 assets/charts.py`, and commit the SVGs. Light and dark versions are
-      picked by the <picture> tags. The colours are checked for contrast and colour blindness.
+  LIVE NUMBERS
+    - .github/workflows/refresh.yml runs assets/refresh.py every morning (or by hand from the
+      Actions tab). It rewrites everything between <!-- auto:NAME --> and <!-- /auto:NAME -->:
+      both charts, the merged PR count & list, Anchor's release, module, test & decision-record
+      counts, and the date at the bottom. Don't edit inside the markers, and keep the markers.
+    - A PR title that reads badly in the list gets a fix in TITLES in assets/refresh.py.
+    - The work tiles in the first chart are closed-source numbers, typed by hand in
+      assets/charts.py. Its colours are checked for contrast and colour blindness.
+    - The two PR badges come straight from shields.io.
 
   MAINTENANCE
-    - The two PR badges count themselves (shields.io issue search).
-    - "35+", "23 projects", the language split and the "All merged PRs" list don't. Regenerate from:
-        gh search prs --author uveshm003 --merged --limit 300 --json url,title,repository -- -user:uveshm003
-    - Anchor numbers (modules, tests, decision records) come from its repo.
-    - Update "Numbers last checked" at the bottom when you change a number.
+    - The highlights table under "Open source" is picked by hand.
     - When the job search ends, remove the "Open to" line, the first "Right now" item
       and the first sentence of "Say hi".
     - The previous README is kept in archive/.
@@ -37,10 +38,12 @@ Currently I'm the primary developer of SyncIT at Halma India, which I took from 
 
 ## 📊 By the numbers
 
+<!-- auto:numbers-chart -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg" />
-  <img src="assets/numbers-light.svg" alt="35+ PRs merged upstream across 23 projects. 12+ subscription apps shipped at Kaymatech on five platforms, with 5 to 6% premium conversion. 5 older apps replaced by SyncIT at Halma India. SyncIT 30 to 35% faster after a schema and query rework. About 99% less manual production work from a settings tool I pitched." />
+  <img src="assets/numbers-light.svg" alt="39 PRs merged upstream across 25 projects. 12+ subscription apps shipped at Kaymatech on five platforms, with 5 to 6% premium conversion. 5 older apps replaced by SyncIT at Halma India. SyncIT 30 to 35% faster after a schema and query rework. About 99% less manual production work from a settings tool I pitched." />
 </picture>
+<!-- /auto:numbers-chart -->
 
 <sub>The open-source PRs are [all public](https://github.com/search?q=author%3Auveshm003+is%3Apr+is%3Amerged+-user%3Auveshm003&type=pullrequests). The work numbers come from closed-source apps, so no links for those, but I'm happy to walk you through any of them.</sub>
 
@@ -83,7 +86,7 @@ A lot of what I've built has money going through it. RevenueCat subscriptions at
 
 A focus app you can't cheat on from the couch. You start a focus mode by tapping your phone on an NFC sticker or a QR code, and the only way out is to get up and tap it again.
 
-[v0.2.0](https://github.com/uveshm003/anchor-android/releases) is out as a pre-release. It's Kotlin & Jetpack Compose across 27 Gradle modules, with 240+ tests (Roborazzi screenshot tests included). It doesn't have the INTERNET permission at all, and [a build check](https://github.com/uveshm003/anchor-android/blob/main/build-logic/convention/src/main/kotlin/io/github/uveshm003/anchor/buildlogic/NoInternetPermission.kt) fails CI if any dependency tries to add it. I wrote [the brief](https://github.com/uveshm003/anchor-android/blob/main/docs/PROJECT_BRIEF.md) before any code, and [11 decision records](https://github.com/uveshm003/anchor-android/tree/main/docs/adr) cover the big calls.
+Latest release: <!-- auto:anchor-release -->[v0.2.0](https://github.com/uveshm003/anchor-android/releases/tag/v0.2.0) (pre-release)<!-- /auto:anchor-release -->. It's Kotlin & Jetpack Compose across <!-- auto:anchor-modules -->28<!-- /auto:anchor-modules --> Gradle modules, with <!-- auto:anchor-tests -->280+<!-- /auto:anchor-tests --> tests (Roborazzi screenshot tests included). It doesn't have the INTERNET permission at all, and [a build check](https://github.com/uveshm003/anchor-android/blob/main/build-logic/convention/src/main/kotlin/io/github/uveshm003/anchor/buildlogic/NoInternetPermission.kt) fails CI if any dependency tries to add it. I wrote [the brief](https://github.com/uveshm003/anchor-android/blob/main/docs/PROJECT_BRIEF.md) before any code, and <!-- auto:anchor-adrs -->[12 decision records](https://github.com/uveshm003/anchor-android/tree/main/docs/adr)<!-- /auto:anchor-adrs --> cover the big calls.
 
 ### Smaller things
 
@@ -100,10 +103,12 @@ A focus app you can't cheat on from the couch. You start a focus mode by tapping
 
 I fix bugs in the Dart, Flutter & Kotlin libraries I use, plus a few I just like. I keep it simple: pick a confirmed issue, reproduce it on main, fix one thing, add a test. Only merged PRs are listed here.
 
+<!-- auto:oss-chart -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg" />
-  <img src="assets/oss-light.svg" alt="Merged upstream PRs by language: Dart and Flutter 24, Kotlin and Android 8, Go 2, Swift 1. 35 in total." />
+  <img src="assets/oss-light.svg" alt="Merged upstream PRs by language: Dart and Flutter 28, Kotlin and Android 8, Go 2, Swift 1. 39 in total." />
 </picture>
+<!-- /auto:oss-chart -->
 
 | Project | What I fixed |
 | --- | --- |
@@ -120,29 +125,35 @@ I fix bugs in the Dart, Flutter & Kotlin libraries I use, plus a few I just like
 <details>
 <summary>All merged PRs, by project</summary>
 
+<!-- auto:merged-list -->
+
 - **[agntcy/dir](https://github.com/agntcy/dir)** · [Warn when runtime.adapter.type is ignored](https://github.com/agntcy/dir/pull/2534) · [Name the server address in connection errors](https://github.com/agntcy/dir/pull/2535)
 - **[alessonqueirozdev-hub/flutter_notemus](https://github.com/alessonqueirozdev-hub/flutter_notemus)** · [Read and write the common/cut time symbol](https://github.com/alessonqueirozdev-hub/flutter_notemus/pull/66) · [Read isFreeTime and additiveGroups from JSON](https://github.com/alessonqueirozdev-hub/flutter_notemus/pull/67) · [Warn on the last four silent MusicXML cases](https://github.com/alessonqueirozdev-hub/flutter_notemus/pull/70)
 - **[AntennaPod/AntennaPod](https://github.com/AntennaPod/AntennaPod)** · [Mark skipped episodes as played again](https://github.com/AntennaPod/AntennaPod/pull/8950)
 - **[dart-frog-dev/dart_frog](https://github.com/dart-frog-dev/dart_frog)** · [Restore the terminal before closing stdin in dev](https://github.com/dart-frog-dev/dart_frog/pull/2006)
+- **[dart-lang/core](https://github.com/dart-lang/core)** · [Allow dots in option names](https://github.com/dart-lang/core/pull/1080)
 - **[dart-lang/dart_style](https://github.com/dart-lang/dart_style)** · [Don't crash on a doc comment in a for loop header](https://github.com/dart-lang/dart_style/pull/1926)
 - **[dart-lang/ecosystem](https://github.com/dart-lang/ecosystem)** · [Accept empty check lists in bin/health.dart](https://github.com/dart-lang/ecosystem/pull/486)
 - **[dart-lang/shelf](https://github.com/dart-lang/shelf)** · [shelf_static: ignore invalid If-Modified-Since headers](https://github.com/dart-lang/shelf/pull/557)
-- **[dart-lang/tools](https://github.com/dart-lang/tools)** · [Fix :empty and :blank matching the wrong elements](https://github.com/dart-lang/tools/pull/2734) · [Print `||` in `UnionSelector.toString()`](https://github.com/dart-lang/tools/pull/2735)
+- **[dart-lang/test](https://github.com/dart-lang/test)** · [Parse upper-case units in Timeout.parse](https://github.com/dart-lang/test/pull/2817)
+- **[dart-lang/tools](https://github.com/dart-lang/tools)** · [Fix :empty and :blank matching the wrong elements](https://github.com/dart-lang/tools/pull/2734) · [Print `||` in `UnionSelector.toString()`](https://github.com/dart-lang/tools/pull/2735) · [Don't use runtimeType in toString](https://github.com/dart-lang/tools/pull/2961)
 - **[felangel/bloc](https://github.com/felangel/bloc)** · [Don't split digits in `prefer_file_naming_conventions`](https://github.com/felangel/bloc/pull/4910)
 - **[groue/GRDB.swift](https://github.com/groue/GRDB.swift)** · [Ignore interruptions when entering the read-only mode](https://github.com/groue/GRDB.swift/pull/1900)
 - **[juliansteenbakker/mobile_scanner](https://github.com/juliansteenbakker/mobile_scanner)** · [Opt in to experimental CameraX APIs so lintDebug passes](https://github.com/juliansteenbakker/mobile_scanner/pull/1852)
 - **[kevmoo/analytica.dart](https://github.com/kevmoo/analytica.dart)** · [Ignore directives mentioned in doc comments in CommentDirectiveParser](https://github.com/kevmoo/analytica.dart/pull/205)
-- **[kushagrasinghx/BitChord](https://github.com/kushagrasinghx/BitChord)** · [Outside shuffle buttons use the app's shuffle, not ExoPlayer's](https://github.com/kushagrasinghx/BitChord/pull/1554) · [Treat KuGou's "纯音乐，请欣赏" notice as no lyrics](https://github.com/kushagrasinghx/BitChord/pull/898) · [Point the swipe hint the way the swipe skips](https://github.com/kushagrasinghx/BitChord/pull/905) · [Setting to hide the output / Listen Together pill](https://github.com/kushagrasinghx/BitChord/pull/906)
+- **[kushagrasinghx/BitChord](https://github.com/kushagrasinghx/BitChord)** · [Treat KuGou's "纯音乐，请欣赏" notice as no lyrics](https://github.com/kushagrasinghx/BitChord/pull/898) · [Point the swipe hint the way the swipe skips](https://github.com/kushagrasinghx/BitChord/pull/905) · [Setting to hide the output / Listen Together pill](https://github.com/kushagrasinghx/BitChord/pull/906) · [Outside shuffle buttons use the app's shuffle, not ExoPlayer's](https://github.com/kushagrasinghx/BitChord/pull/1554)
 - **[leancodepl/marionette_mcp](https://github.com/leancodepl/marionette_mcp)** · [Time out connect when the VM service stops answering](https://github.com/leancodepl/marionette_mcp/pull/143)
 - **[leancodepl/patrol](https://github.com/leancodepl/patrol)** · [Document the --ios option for iOS Simulator runs](https://github.com/leancodepl/patrol/pull/3327) · [Resolve dependencies in gen_from_schema](https://github.com/leancodepl/patrol/pull/3330)
 - **[open-telemetry/opentelemetry-kotlin](https://github.com/open-telemetry/opentelemetry-kotlin)** · [Use the default config when a tracer or logger configurator throws](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1661) · [Report the first baggage entry dropped by the 180-entry limit](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1698) · [Return false from Scope.detach() when it is out of order](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1699)
 - **[rrousselGit/freezed](https://github.com/rrousselGit/freezed)** · [Enable freezed_lint in the Freezed example](https://github.com/rrousselGit/freezed/pull/1383)
 - **[rrousselGit/riverpod](https://github.com/rrousselGit/riverpod)** · [Make the AsyncValueIsLoadingException constructor public](https://github.com/rrousselGit/riverpod/pull/4944) · [Allow build 5 in riverpod_generator](https://github.com/rrousselGit/riverpod/pull/4945)
-- **[schultek/jaspr](https://github.com/schultek/jaspr)** · [Render an infinite animation count as `infinite`](https://github.com/schultek/jaspr/pull/1020)
+- **[schultek/jaspr](https://github.com/schultek/jaspr)** · [Render an infinite animation count as `infinite`](https://github.com/schultek/jaspr/pull/1020) · [Let renderComponent run outside its package](https://github.com/schultek/jaspr/pull/1050)
 - **[serverpod/serverpod](https://github.com/serverpod/serverpod)** · [Skip error reporting when sending on an already closed method stream websocket](https://github.com/serverpod/serverpod/pull/5905)
 - **[simolus3/drift](https://github.com/simolus3/drift)** · [Remove comma after moved insert mode argument](https://github.com/simolus3/drift/pull/3890)
 - **[SirusCodes/Heartry](https://github.com/SirusCodes/Heartry)** · [Keep changelog dialog buttons visible on narrow screens](https://github.com/SirusCodes/Heartry/pull/18) · [Wait for shared images to be written before sharing](https://github.com/SirusCodes/Heartry/pull/19)
 - **[VeryGoodOpenSource/very_good_test_runner](https://github.com/VeryGoodOpenSource/very_good_test_runner)** · [Parse test events split across stdout chunks](https://github.com/VeryGoodOpenSource/very_good_test_runner/pull/66)
+
+<!-- /auto:merged-list -->
 
 </details>
 
@@ -194,4 +205,4 @@ If you're hiring for a mobile role where one person owns the feature, I'd love t
 
 [Email](mailto:uveshmenpur.03@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammaduvesh/) · [Portfolio](https://uveshm003.github.io/)
 
-<sub>Numbers last checked on 8 Dec 2026.</sub>
+<sub>The PR counts, charts & Anchor numbers update themselves every morning. Last change on <!-- auto:date -->10 Dec 2026<!-- /auto:date -->.</sub>

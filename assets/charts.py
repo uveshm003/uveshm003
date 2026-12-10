@@ -1,28 +1,31 @@
 #!/usr/bin/env python3
-"""Builds the README's small charts as light and dark SVGs.
+"""Draws the README's two small charts as light and dark SVGs.
 
-Edit the numbers below, then run:  python3 assets/charts.py
-Colours are checked for contrast and colour-blind separation on GitHub's
-light (#ffffff) and dark (#0d1117) backgrounds. Keep the order of SPLIT's
-colours as it is (teal, blue, amber, plum).
+refresh.py calls write() with the live numbers, so run that one:  python3 assets/refresh.py
+WORK below holds the closed-source numbers, typed by hand. Colours are checked for contrast
+and colour-blind separation on GitHub's light (#ffffff) and dark (#0d1117) backgrounds.
+Keep the order of the series colours as it is (teal, blue, amber, plum).
 """
 from pathlib import Path
 
 HERE = Path(__file__).parent
 
-# Headline numbers: (value, label, context)
-NUMBERS = [
-    ("35+", "PRs merged upstream", "23 projects, every one public"),
+# Work tiles: (value, label, context). The first tile (merged PRs) comes from refresh.py.
+WORK = [
     ("12+", "subscription apps shipped", "Kaymatech, five platforms"),
     ("5–6%", "premium conversion", "across those apps"),
     ("5 → 1", "older apps replaced by SyncIT", "Halma India"),
     ("30–35%", "faster SyncIT", "after a schema & query rework"),
     ("~99%", "less manual production work", "from a settings tool I pitched"),
 ]
+WORK_ALT = (
+    "12+ subscription apps shipped at Kaymatech on five platforms, with 5 to 6% premium conversion. "
+    "5 older apps replaced by SyncIT at Halma India. SyncIT 30 to 35% faster after a schema and query "
+    "rework. About 99% less manual production work from a settings tool I pitched."
+)
 
-# Merged upstream PRs by language, biggest first.
 SPLIT_TITLE = "Merged upstream PRs, by language"
-SPLIT = [("Dart & Flutter", 24), ("Kotlin & Android", 8), ("Go", 2), ("Swift", 1)]
+SERIES = 4  # colours per theme; refresh.py folds anything past this into "Other"
 
 THEMES = {
     "light": dict(
@@ -59,12 +62,12 @@ def svg(w, h, label, body):
     )
 
 
-def numbers(t):
+def numbers(t, tiles):
     cols, gap, tw, th = 3, 14, 284, 116
-    rows = -(-len(NUMBERS) // cols)
+    rows = -(-len(tiles) // cols)
     w, h = cols * tw + (cols - 1) * gap, rows * th + (rows - 1) * gap
     out = []
-    for i, (value, label, context) in enumerate(NUMBERS):
+    for i, (value, label, context) in enumerate(tiles):
         x = (i % cols) * (tw + gap)
         y = (i // cols) * (th + gap)
         out.append(
@@ -75,14 +78,14 @@ def numbers(t):
             f'<text x="{x + 20}" y="{y + 81}" font-size="14" font-weight="500" fill="{t["ink"]}">{esc(label)}</text>\n'
             f'<text x="{x + 20}" y="{y + 100}" font-size="12.5" fill="{t["muted"]}">{esc(context)}</text>\n'
         )
-    alt = "; ".join(f"{v} {l} ({c})" for v, l, c in NUMBERS)
+    alt = "; ".join(f"{v} {l} ({c})" for v, l, c in tiles)
     return svg(w, h, alt, "".join(out))
 
 
-def split(t):
+def split(t, parts):
     w, bar_y, bar_h, gap = 880, 34, 28, 2
-    total = sum(n for _, n in SPLIT)
-    usable = w - gap * (len(SPLIT) - 1)
+    total = sum(n for _, n in parts)
+    usable = w - gap * (len(parts) - 1)
     out = [
         f'<text x="0" y="18" font-size="14" font-weight="600" fill="{t["ink"]}">'
         f'{esc(SPLIT_TITLE)}</text>\n'
@@ -90,7 +93,7 @@ def split(t):
     ]
     x = 0.0
     legend_bits = []
-    for i, (name, n) in enumerate(SPLIT):
+    for i, (name, n) in enumerate(parts):
         bw = usable * n / total
         out.append(
             f'<rect x="{x:.1f}" y="{bar_y}" width="{bw:.1f}" height="{bar_h}" rx="4" fill="{t["series"][i]}"/>\n'
@@ -115,12 +118,17 @@ def split(t):
             f'<text x="{lx + 16:.1f}" y="{ly}" font-size="13" fill="{t["muted"]}">{esc(text)}</text>\n'
         )
         lx += 16 + text_width(text, 13) * 0.92 + 22
-    alt = f"{SPLIT_TITLE}: " + ", ".join(f"{name} {n}" for name, n in SPLIT) + f" ({total} in total)"
+    alt = f"{SPLIT_TITLE}: " + ", ".join(f"{name} {n}" for name, n in parts) + f" ({total} in total)"
     return svg(w, ly + 6, alt, "".join(out))
 
 
-if __name__ == "__main__":
+def write(tiles, parts):
+    """Writes both charts in both themes. Returns True if any file changed."""
+    changed = False
     for mode, t in THEMES.items():
-        (HERE / f"numbers-{mode}.svg").write_text(numbers(t))
-        (HERE / f"oss-{mode}.svg").write_text(split(t))
-    print("wrote", ", ".join(sorted(p.name for p in HERE.glob("*.svg"))))
+        for name, content in ((f"numbers-{mode}.svg", numbers(t, tiles)), (f"oss-{mode}.svg", split(t, parts))):
+            path = HERE / name
+            if not path.exists() or path.read_text() != content:
+                path.write_text(content)
+                changed = True
+    return changed
