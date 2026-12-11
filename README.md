@@ -41,7 +41,7 @@ Currently I'm the primary developer of SyncIT at Halma India, which I took from 
 <!-- auto:numbers-chart -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg" />
-  <img src="assets/numbers-light.svg" alt="39 PRs merged upstream across 25 projects. 12+ subscription apps shipped at Kaymatech on five platforms, with 5 to 6% premium conversion. 5 older apps replaced by SyncIT at Halma India. SyncIT 30 to 35% faster after a schema and query rework. About 99% less manual production work from a settings tool I pitched." />
+  <img src="assets/numbers-light.svg" alt="42 PRs merged upstream across 27 projects. 12+ subscription apps shipped at Kaymatech on five platforms, with 5 to 6% premium conversion. 5 older apps replaced by SyncIT at Halma India. SyncIT 30 to 35% faster after a schema and query rework. About 99% less manual production work from a settings tool I pitched." />
 </picture>
 <!-- /auto:numbers-chart -->
 
@@ -106,7 +106,7 @@ I fix bugs in the Dart, Flutter & Kotlin libraries I use, plus a few I just like
 <!-- auto:oss-chart -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg" />
-  <img src="assets/oss-light.svg" alt="Merged upstream PRs by language: Dart and Flutter 28, Kotlin and Android 8, Go 2, Swift 1. 39 in total." />
+  <img src="assets/oss-light.svg" alt="Merged upstream PRs by language: Dart and Flutter 31, Kotlin and Android 8, Go 2, Swift 1. 42 in total." />
 </picture>
 <!-- /auto:oss-chart -->
 
@@ -133,11 +133,13 @@ I fix bugs in the Dart, Flutter & Kotlin libraries I use, plus a few I just like
 - **[dart-frog-dev/dart_frog](https://github.com/dart-frog-dev/dart_frog)** · [Restore the terminal before closing stdin in dev](https://github.com/dart-frog-dev/dart_frog/pull/2006)
 - **[dart-lang/core](https://github.com/dart-lang/core)** · [Allow dots in option names](https://github.com/dart-lang/core/pull/1080)
 - **[dart-lang/dart_style](https://github.com/dart-lang/dart_style)** · [Don't crash on a doc comment in a for loop header](https://github.com/dart-lang/dart_style/pull/1926)
+- **[dart-lang/dartdoc](https://github.com/dart-lang/dartdoc)** · [Print help and version from the standalone dartdoc executable](https://github.com/dart-lang/dartdoc/pull/4336)
 - **[dart-lang/ecosystem](https://github.com/dart-lang/ecosystem)** · [Accept empty check lists in bin/health.dart](https://github.com/dart-lang/ecosystem/pull/486)
 - **[dart-lang/shelf](https://github.com/dart-lang/shelf)** · [shelf_static: ignore invalid If-Modified-Since headers](https://github.com/dart-lang/shelf/pull/557)
 - **[dart-lang/test](https://github.com/dart-lang/test)** · [Parse upper-case units in Timeout.parse](https://github.com/dart-lang/test/pull/2817)
 - **[dart-lang/tools](https://github.com/dart-lang/tools)** · [Fix :empty and :blank matching the wrong elements](https://github.com/dart-lang/tools/pull/2734) · [Print `||` in `UnionSelector.toString()`](https://github.com/dart-lang/tools/pull/2735) · [Don't use runtimeType in toString](https://github.com/dart-lang/tools/pull/2961)
 - **[felangel/bloc](https://github.com/felangel/bloc)** · [Don't split digits in `prefer_file_naming_conventions`](https://github.com/felangel/bloc/pull/4910)
+- **[googleapis/google-cloud-dart](https://github.com/googleapis/google-cloud-dart)** · [Reject cyclic maps and lists in WktValue.fromJson](https://github.com/googleapis/google-cloud-dart/pull/412)
 - **[groue/GRDB.swift](https://github.com/groue/GRDB.swift)** · [Ignore interruptions when entering the read-only mode](https://github.com/groue/GRDB.swift/pull/1900)
 - **[juliansteenbakker/mobile_scanner](https://github.com/juliansteenbakker/mobile_scanner)** · [Opt in to experimental CameraX APIs so lintDebug passes](https://github.com/juliansteenbakker/mobile_scanner/pull/1852)
 - **[kevmoo/analytica.dart](https://github.com/kevmoo/analytica.dart)** · [Ignore directives mentioned in doc comments in CommentDirectiveParser](https://github.com/kevmoo/analytica.dart/pull/205)
@@ -147,7 +149,7 @@ I fix bugs in the Dart, Flutter & Kotlin libraries I use, plus a few I just like
 - **[open-telemetry/opentelemetry-kotlin](https://github.com/open-telemetry/opentelemetry-kotlin)** · [Use the default config when a tracer or logger configurator throws](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1661) · [Report the first baggage entry dropped by the 180-entry limit](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1698) · [Return false from Scope.detach() when it is out of order](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1699)
 - **[rrousselGit/freezed](https://github.com/rrousselGit/freezed)** · [Enable freezed_lint in the Freezed example](https://github.com/rrousselGit/freezed/pull/1383)
 - **[rrousselGit/riverpod](https://github.com/rrousselGit/riverpod)** · [Make the AsyncValueIsLoadingException constructor public](https://github.com/rrousselGit/riverpod/pull/4944) · [Allow build 5 in riverpod_generator](https://github.com/rrousselGit/riverpod/pull/4945)
-- **[schultek/jaspr](https://github.com/schultek/jaspr)** · [Render an infinite animation count as `infinite`](https://github.com/schultek/jaspr/pull/1020) · [Let renderComponent run outside its package](https://github.com/schultek/jaspr/pull/1050)
+- **[schultek/jaspr](https://github.com/schultek/jaspr)** · [Render an infinite animation count as `infinite`](https://github.com/schultek/jaspr/pull/1020) · [Let renderComponent run outside its package](https://github.com/schultek/jaspr/pull/1050) · [Export NotificationListener from package:jaspr](https://github.com/schultek/jaspr/pull/1051)
 - **[serverpod/serverpod](https://github.com/serverpod/serverpod)** · [Skip error reporting when sending on an already closed method stream websocket](https://github.com/serverpod/serverpod/pull/5905)
 - **[simolus3/drift](https://github.com/simolus3/drift)** · [Remove comma after moved insert mode argument](https://github.com/simolus3/drift/pull/3890)
 - **[SirusCodes/Heartry](https://github.com/SirusCodes/Heartry)** · [Keep changelog dialog buttons visible on narrow screens](https://github.com/SirusCodes/Heartry/pull/18) · [Wait for shared images to be written before sharing](https://github.com/SirusCodes/Heartry/pull/19)
@@ -205,4 +207,4 @@ If you're hiring for a mobile role where one person owns the feature, I'd love t
 
 [Email](mailto:uveshmenpur.03@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammaduvesh/) · [Portfolio](https://uveshm003.github.io/)
 
-<sub>The PR counts, charts & Anchor numbers update themselves every morning. Last change on <!-- auto:date -->10 Dec 2026<!-- /auto:date -->.</sub>
+<sub>The PR counts, charts & Anchor numbers update themselves every morning. Last change on <!-- auto:date -->11 Dec 2026<!-- /auto:date -->.</sub>
