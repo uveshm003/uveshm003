@@ -11,7 +11,7 @@
 
   LIVE NUMBERS
     - .github/workflows/refresh.yml runs assets/refresh.py every morning (or by hand from the
-      Actions tab). It rewrites everything between <!-- auto:NAME --> and <!-- /auto:NAME -->:
+      Actions tab). It rewrites everything between each "auto:NAME" and "/auto:NAME" comment pair:
       both charts, the merged PR count & list, Anchor's release, module, test & decision-record
       counts, and the date at the bottom. Don't edit inside the markers, and keep the markers.
     - A PR title that reads badly in the list gets a fix in TITLES in assets/refresh.py.
