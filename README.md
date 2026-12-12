@@ -41,7 +41,7 @@ Currently I'm the primary developer of SyncIT at Halma India, which I took from 
 <!-- auto:numbers-chart -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg" />
-  <img src="assets/numbers-light.svg" alt="43 PRs merged upstream across 27 projects. 12+ subscription apps shipped at Kaymatech on five platforms, with 5 to 6% premium conversion. 5 older apps replaced by SyncIT at Halma India. SyncIT 30 to 35% faster after a schema and query rework. About 99% less manual production work from a settings tool I pitched." />
+  <img src="assets/numbers-light.svg" alt="44 PRs merged upstream across 27 projects. 12+ subscription apps shipped at Kaymatech on five platforms, with 5 to 6% premium conversion. 5 older apps replaced by SyncIT at Halma India. SyncIT 30 to 35% faster after a schema and query rework. About 99% less manual production work from a settings tool I pitched." />
 </picture>
 <!-- /auto:numbers-chart -->
 
@@ -106,7 +106,7 @@ I fix bugs in the Dart, Flutter & Kotlin libraries I use, plus a few I just like
 <!-- auto:oss-chart -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg" />
-  <img src="assets/oss-light.svg" alt="Merged upstream PRs by language: Dart and Flutter 32, Kotlin and Android 8, Go 2, Swift 1. 43 in total." />
+  <img src="assets/oss-light.svg" alt="Merged upstream PRs by language: Dart and Flutter 33, Kotlin and Android 8, Go 2, Swift 1. 44 in total." />
 </picture>
 <!-- /auto:oss-chart -->
 
@@ -141,7 +141,7 @@ I fix bugs in the Dart, Flutter & Kotlin libraries I use, plus a few I just like
 - **[felangel/bloc](https://github.com/felangel/bloc)** · [Don't split digits in `prefer_file_naming_conventions`](https://github.com/felangel/bloc/pull/4910)
 - **[googleapis/google-cloud-dart](https://github.com/googleapis/google-cloud-dart)** · [Reject cyclic maps and lists in WktValue.fromJson](https://github.com/googleapis/google-cloud-dart/pull/412)
 - **[groue/GRDB.swift](https://github.com/groue/GRDB.swift)** · [Ignore interruptions when entering the read-only mode](https://github.com/groue/GRDB.swift/pull/1900)
-- **[juliansteenbakker/mobile_scanner](https://github.com/juliansteenbakker/mobile_scanner)** · [Opt in to experimental CameraX APIs so lintDebug passes](https://github.com/juliansteenbakker/mobile_scanner/pull/1852)
+- **[juliansteenbakker/mobile_scanner](https://github.com/juliansteenbakker/mobile_scanner)** · [Opt in to experimental CameraX APIs so lintDebug passes](https://github.com/juliansteenbakker/mobile_scanner/pull/1852) · [Cancel a pending start on stop and clear the camera on release](https://github.com/juliansteenbakker/mobile_scanner/pull/1886)
 - **[kevmoo/analytica.dart](https://github.com/kevmoo/analytica.dart)** · [Ignore directives mentioned in doc comments in CommentDirectiveParser](https://github.com/kevmoo/analytica.dart/pull/205)
 - **[kushagrasinghx/BitChord](https://github.com/kushagrasinghx/BitChord)** · [Treat KuGou's "纯音乐，请欣赏" notice as no lyrics](https://github.com/kushagrasinghx/BitChord/pull/898) · [Point the swipe hint the way the swipe skips](https://github.com/kushagrasinghx/BitChord/pull/905) · [Setting to hide the output / Listen Together pill](https://github.com/kushagrasinghx/BitChord/pull/906) · [Outside shuffle buttons use the app's shuffle, not ExoPlayer's](https://github.com/kushagrasinghx/BitChord/pull/1554)
 - **[leancodepl/marionette_mcp](https://github.com/leancodepl/marionette_mcp)** · [Time out connect when the VM service stops answering](https://github.com/leancodepl/marionette_mcp/pull/143)
@@ -207,4 +207,4 @@ If you're hiring for a mobile role where one person owns the feature, I'd love t
 
 [Email](mailto:uveshmenpur.03@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammaduvesh/) · [Portfolio](https://uveshm003.github.io/)
 
-<sub>The PR counts, charts & Anchor numbers update themselves every morning. Last change on <!-- auto:date -->11 Dec 2026<!-- /auto:date -->.</sub>
+<sub>The PR counts, charts & Anchor numbers update themselves every morning. Last change on <!-- auto:date -->12 Dec 2026<!-- /auto:date -->.</sub>
