@@ -41,7 +41,7 @@ Currently I'm the primary developer of SyncIT at Halma India, which I took from 
 <!-- auto:numbers-chart -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg" />
-  <img src="assets/numbers-light.svg" alt="44 PRs merged upstream across 27 projects. 12+ subscription apps shipped at Kaymatech on five platforms, with 5 to 6% premium conversion. 5 older apps replaced by SyncIT at Halma India. SyncIT 30 to 35% faster after a schema and query rework. About 99% less manual production work from a settings tool I pitched." />
+  <img src="assets/numbers-light.svg" alt="45 PRs merged upstream across 28 projects. 12+ subscription apps shipped at Kaymatech on five platforms, with 5 to 6% premium conversion. 5 older apps replaced by SyncIT at Halma India. SyncIT 30 to 35% faster after a schema and query rework. About 99% less manual production work from a settings tool I pitched." />
 </picture>
 <!-- /auto:numbers-chart -->
 
@@ -106,7 +106,7 @@ I fix bugs in the Dart, Flutter & Kotlin libraries I use, plus a few I just like
 <!-- auto:oss-chart -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg" />
-  <img src="assets/oss-light.svg" alt="Merged upstream PRs by language: Dart and Flutter 33, Kotlin and Android 8, Go 2, Swift 1. 44 in total." />
+  <img src="assets/oss-light.svg" alt="Merged upstream PRs by language: Dart and Flutter 34, Kotlin and Android 8, Go 2, Swift 1. 45 in total." />
 </picture>
 <!-- /auto:oss-chart -->
 
@@ -147,6 +147,7 @@ I fix bugs in the Dart, Flutter & Kotlin libraries I use, plus a few I just like
 - **[leancodepl/marionette_mcp](https://github.com/leancodepl/marionette_mcp)** · [Time out connect when the VM service stops answering](https://github.com/leancodepl/marionette_mcp/pull/143)
 - **[leancodepl/patrol](https://github.com/leancodepl/patrol)** · [Document the --ios option for iOS Simulator runs](https://github.com/leancodepl/patrol/pull/3327) · [Resolve dependencies in gen_from_schema](https://github.com/leancodepl/patrol/pull/3330)
 - **[open-telemetry/opentelemetry-kotlin](https://github.com/open-telemetry/opentelemetry-kotlin)** · [Use the default config when a tracer or logger configurator throws](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1661) · [Report the first baggage entry dropped by the 180-entry limit](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1698) · [Return false from Scope.detach() when it is out of order](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1699)
+- **[powersync-ja/powersync.dart](https://github.com/powersync-ja/powersync.dart)** · [Reconnect when the sync stream stops receiving data](https://github.com/powersync-ja/powersync.dart/pull/523)
 - **[rrousselGit/freezed](https://github.com/rrousselGit/freezed)** · [Enable freezed_lint in the Freezed example](https://github.com/rrousselGit/freezed/pull/1383)
 - **[rrousselGit/riverpod](https://github.com/rrousselGit/riverpod)** · [Make the AsyncValueIsLoadingException constructor public](https://github.com/rrousselGit/riverpod/pull/4944) · [Allow build 5 in riverpod_generator](https://github.com/rrousselGit/riverpod/pull/4945)
 - **[schultek/jaspr](https://github.com/schultek/jaspr)** · [Render an infinite animation count as `infinite`](https://github.com/schultek/jaspr/pull/1020) · [Let renderComponent run outside its package](https://github.com/schultek/jaspr/pull/1050) · [Export NotificationListener from package:jaspr](https://github.com/schultek/jaspr/pull/1051)
@@ -207,4 +208,4 @@ If you're hiring for a mobile role where one person owns the feature, I'd love t
 
 [Email](mailto:uveshmenpur.03@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammaduvesh/) · [Portfolio](https://uveshm003.github.io/)
 
-<sub>The PR counts, charts & Anchor numbers update themselves every morning. Last change on <!-- auto:date -->12 Dec 2026<!-- /auto:date -->.</sub>
+<sub>The PR counts, charts & Anchor numbers update themselves every morning. Last change on <!-- auto:date -->14 Dec 2026<!-- /auto:date -->.</sub>
