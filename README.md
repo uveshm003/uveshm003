@@ -41,7 +41,7 @@ Currently I'm the primary developer of SyncIT at Halma India, which I took from 
 <!-- auto:numbers-chart -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg" />
-  <img src="assets/numbers-light.svg" alt="46 PRs merged upstream across 29 projects. 12+ subscription apps shipped at Kaymatech on five platforms, with 5 to 6% premium conversion. 5 older apps replaced by SyncIT at Halma India. SyncIT 30 to 35% faster after a schema and query rework. About 99% less manual production work from a settings tool I pitched." />
+  <img src="assets/numbers-light.svg" alt="50 PRs merged upstream across 31 projects. 12+ subscription apps shipped at Kaymatech on five platforms, with 5 to 6% premium conversion. 5 older apps replaced by SyncIT at Halma India. SyncIT 30 to 35% faster after a schema and query rework. About 99% less manual production work from a settings tool I pitched." />
 </picture>
 <!-- /auto:numbers-chart -->
 
@@ -106,7 +106,7 @@ I fix bugs in the Dart, Flutter & Kotlin libraries I use, plus a few I just like
 <!-- auto:oss-chart -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg" />
-  <img src="assets/oss-light.svg" alt="Merged upstream PRs by language: Dart and Flutter 34, Kotlin and Android 9, Go 2, Swift 1. 46 in total." />
+  <img src="assets/oss-light.svg" alt="Merged upstream PRs by language: Dart and Flutter 38, Kotlin and Android 9, Go 2, Swift 1. 50 in total." />
 </picture>
 <!-- /auto:oss-chart -->
 
@@ -141,6 +141,7 @@ I fix bugs in the Dart, Flutter & Kotlin libraries I use, plus a few I just like
 - **[felangel/bloc](https://github.com/felangel/bloc)** · [Don't split digits in `prefer_file_naming_conventions`](https://github.com/felangel/bloc/pull/4910)
 - **[googleapis/google-cloud-dart](https://github.com/googleapis/google-cloud-dart)** · [Reject cyclic maps and lists in WktValue.fromJson](https://github.com/googleapis/google-cloud-dart/pull/412)
 - **[groue/GRDB.swift](https://github.com/groue/GRDB.swift)** · [Ignore interruptions when entering the read-only mode](https://github.com/groue/GRDB.swift/pull/1900)
+- **[jonasbark/flutter_in_app_update](https://github.com/jonasbark/flutter_in_app_update)** · [Remove the package attribute from the Android manifest](https://github.com/jonasbark/flutter_in_app_update/pull/143)
 - **[juliansteenbakker/mobile_scanner](https://github.com/juliansteenbakker/mobile_scanner)** · [Opt in to experimental CameraX APIs so lintDebug passes](https://github.com/juliansteenbakker/mobile_scanner/pull/1852) · [Cancel a pending start on stop and clear the camera on release](https://github.com/juliansteenbakker/mobile_scanner/pull/1886)
 - **[kevmoo/analytica.dart](https://github.com/kevmoo/analytica.dart)** · [Ignore directives mentioned in doc comments in CommentDirectiveParser](https://github.com/kevmoo/analytica.dart/pull/205)
 - **[Kotlin/dokka](https://github.com/Kotlin/dokka)** · [Keep the CommentTable style on the table, not on its cells](https://github.com/Kotlin/dokka/pull/4637)
@@ -155,6 +156,7 @@ I fix bugs in the Dart, Flutter & Kotlin libraries I use, plus a few I just like
 - **[serverpod/serverpod](https://github.com/serverpod/serverpod)** · [Skip error reporting when sending on an already closed method stream websocket](https://github.com/serverpod/serverpod/pull/5905)
 - **[simolus3/drift](https://github.com/simolus3/drift)** · [Remove comma after moved insert mode argument](https://github.com/simolus3/drift/pull/3890)
 - **[SirusCodes/Heartry](https://github.com/SirusCodes/Heartry)** · [Keep changelog dialog buttons visible on narrow screens](https://github.com/SirusCodes/Heartry/pull/18) · [Wait for shared images to be written before sharing](https://github.com/SirusCodes/Heartry/pull/19)
+- **[VeryGoodOpenSource/very_good_cli](https://github.com/VeryGoodOpenSource/very_good_cli)** · [Make the TestEvent extension unnamed](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1872) · [Cover the FileSystemException branch of _expandMembers on every platform](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1873) · [Make the workspace-not-found tests independent of the machine](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1874)
 - **[VeryGoodOpenSource/very_good_test_runner](https://github.com/VeryGoodOpenSource/very_good_test_runner)** · [Parse test events split across stdout chunks](https://github.com/VeryGoodOpenSource/very_good_test_runner/pull/66)
 
 <!-- /auto:merged-list -->
@@ -209,4 +211,4 @@ If you're hiring for a mobile role where one person owns the feature, I'd love t
 
 [Email](mailto:uveshmenpur.03@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammaduvesh/) · [Portfolio](https://uveshm003.github.io/)
 
-<sub>The PR counts, charts & Anchor numbers update themselves every morning. Last change on <!-- auto:date -->14 Dec 2026<!-- /auto:date -->.</sub>
+<sub>The PR counts, charts & Anchor numbers update themselves every morning. Last change on <!-- auto:date -->16 Dec 2026<!-- /auto:date -->.</sub>
