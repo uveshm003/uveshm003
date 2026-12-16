@@ -10,18 +10,18 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 
-# Work tiles: (value, label, context). The first tile (merged PRs) comes from refresh.py.
+# Work tiles: (value, label, context). The last tile (merged PRs) comes from refresh.py.
 WORK = [
-    ("12+", "subscription apps shipped", "Kaymatech, five platforms"),
-    ("5–6%", "premium conversion", "across those apps"),
     ("5 → 1", "older apps replaced by SyncIT", "Halma India"),
-    ("30–35%", "faster SyncIT", "after a schema & query rework"),
-    ("~99%", "less manual production work", "from a settings tool I pitched"),
+    ("30–35%", "faster SyncIT", "after a query & loading rework"),
+    ("12+", "subscription apps shipped", "Kaymatech, five platforms"),
+    ("5–6%", "of users went premium", "across those apps"),
+    ("6", "apps brought to Windows", "with in-app purchases I built"),
 ]
 WORK_ALT = (
-    "12+ subscription apps shipped at Kaymatech on five platforms, with 5 to 6% premium conversion. "
-    "5 older apps replaced by SyncIT at Halma India. SyncIT 30 to 35% faster after a schema and query "
-    "rework. About 99% less manual production work from a settings tool I pitched."
+    "5 older apps replaced by SyncIT at Halma India. SyncIT 30 to 35% faster after a query and loading "
+    "rework. 12+ subscription apps shipped at Kaymatech on five platforms, with 5 to 6% of users going "
+    "premium. 6 apps brought to Windows with in-app purchases I built."
 )
 
 SPLIT_TITLE = "Merged upstream PRs, by language"

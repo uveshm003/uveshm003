@@ -29,7 +29,8 @@ USER = "uveshm003"
 ANCHOR = f"{USER}/anchor-android"
 MERGED = f"author:{USER} is:pr is:merged -user:{USER}"
 
-LANGUAGES = {"Dart": "Dart & Flutter", "Kotlin": "Kotlin & Android", "Java": "Kotlin & Android"}
+# Anything not listed here is counted as "Other", which always comes last.
+LANGUAGES = {"Dart": "Dart & Flutter", "Kotlin": "Kotlin & Android", "Java": "Kotlin & Android", "Swift": "Swift"}
 
 # PR titles lose their "fix(scope):" or "[package]" prefix on their own.
 # Add a title here only when the cleaned one still reads badly.
@@ -113,10 +114,10 @@ def merged_list(prs):
 def languages(prs):
     counts = {}
     for pr in prs:
-        language = (pr["repository"]["primaryLanguage"] or {}).get("name") or "Other"
-        group = LANGUAGES.get(language, language)
+        language = (pr["repository"]["primaryLanguage"] or {}).get("name")
+        group = LANGUAGES.get(language, "Other")
         counts[group] = counts.get(group, 0) + 1
-    parts = sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))
+    parts = sorted(counts.items(), key=lambda kv: (kv[0] == "Other", -kv[1], kv[0]))
     if len(parts) > charts.SERIES:
         keep = parts[: charts.SERIES - 1]
         parts = keep + [("Other", sum(n for _, n in parts[charts.SERIES - 1:]))]
@@ -164,12 +165,12 @@ def main():
     prs = merged_prs()
     projects = len({pr["repository"]["nameWithOwner"] for pr in prs})
     parts = languages(prs)
-    first = (str(len(prs)), "PRs merged upstream", f"{projects} projects, every one public")
-    charts_changed = charts.write([first] + charts.WORK, parts)
+    last = (str(len(prs)), "PRs merged upstream", f"{projects} projects, every one public")
+    charts_changed = charts.write(charts.WORK + [last], parts)
 
     split_alt = ", ".join(f"{name.replace('&', 'and')} {n}" for name, n in parts)
     updates = {
-        "numbers-chart": picture("numbers", f"{len(prs)} PRs merged upstream across {projects} projects. {charts.WORK_ALT}"),
+        "numbers-chart": picture("numbers", f"{charts.WORK_ALT} {len(prs)} PRs merged upstream across {projects} projects."),
         "oss-chart": picture("oss", f"Merged upstream PRs by language: {split_alt}. {len(prs)} in total."),
         "merged-list": merged_list(prs),
         **anchor(),
