@@ -15,7 +15,7 @@ Right now I'm the main app developer on SyncIT at Halma India, which I took from
 <!-- auto:numbers-chart -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg" />
-  <img src="assets/numbers-light.svg" alt="5 older apps replaced by SyncIT at Halma India. SyncIT 30 to 35% faster after a query and loading rework. 12+ subscription apps shipped at Kaymatech on five platforms, with 5 to 6% of users going premium. 6 apps brought to Windows with in-app purchases I built. 50 PRs merged upstream across 31 projects." />
+  <img src="assets/numbers-light.svg" alt="5 older apps replaced by SyncIT at Halma India. SyncIT 30 to 35% faster after a query and loading rework. 12+ subscription apps shipped at Kaymatech on five platforms, with 5 to 6% of users going premium. 6 apps brought to Windows with in-app purchases I built. 52 PRs merged upstream across 32 projects." />
 </picture>
 <!-- /auto:numbers-chart -->
 
@@ -86,7 +86,7 @@ I fix bugs in the libraries I use, mostly Dart, Flutter & Kotlin. I keep it simp
 <!-- auto:oss-chart -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg" />
-  <img src="assets/oss-light.svg" alt="Merged upstream PRs by language: Dart and Flutter 38, Kotlin and Android 9, Swift 1, Other 2. 50 in total." />
+  <img src="assets/oss-light.svg" alt="Merged upstream PRs by language: Dart and Flutter 40, Kotlin and Android 9, Swift 1, Other 2. 52 in total." />
 </picture>
 <!-- /auto:oss-chart -->
 
@@ -120,13 +120,14 @@ I fix bugs in the libraries I use, mostly Dart, Flutter & Kotlin. I keep it simp
 - **[felangel/bloc](https://github.com/felangel/bloc)** · [Don't split digits in `prefer_file_naming_conventions`](https://github.com/felangel/bloc/pull/4910)
 - **[googleapis/google-cloud-dart](https://github.com/googleapis/google-cloud-dart)** · [Reject cyclic maps and lists in WktValue.fromJson](https://github.com/googleapis/google-cloud-dart/pull/412)
 - **[groue/GRDB.swift](https://github.com/groue/GRDB.swift)** · [Ignore interruptions when entering the read-only mode](https://github.com/groue/GRDB.swift/pull/1900)
+- **[ImranR98/Obtainium](https://github.com/ImranR98/Obtainium)** · [Apply the minimum update age to apps that have no release yet](https://github.com/ImranR98/Obtainium/pull/3555)
 - **[jonasbark/flutter_in_app_update](https://github.com/jonasbark/flutter_in_app_update)** · [Remove the package attribute from the Android manifest](https://github.com/jonasbark/flutter_in_app_update/pull/143)
 - **[juliansteenbakker/mobile_scanner](https://github.com/juliansteenbakker/mobile_scanner)** · [Opt in to experimental CameraX APIs so lintDebug passes](https://github.com/juliansteenbakker/mobile_scanner/pull/1852) · [Cancel a pending start on stop and clear the camera on release](https://github.com/juliansteenbakker/mobile_scanner/pull/1886)
 - **[kevmoo/analytica.dart](https://github.com/kevmoo/analytica.dart)** · [Ignore directives mentioned in doc comments in CommentDirectiveParser](https://github.com/kevmoo/analytica.dart/pull/205)
 - **[Kotlin/dokka](https://github.com/Kotlin/dokka)** · [Keep the CommentTable style on the table, not on its cells](https://github.com/Kotlin/dokka/pull/4637)
 - **[kushagrasinghx/BitChord](https://github.com/kushagrasinghx/BitChord)** · [Treat KuGou's "纯音乐，请欣赏" notice as no lyrics](https://github.com/kushagrasinghx/BitChord/pull/898) · [Point the swipe hint the way the swipe skips](https://github.com/kushagrasinghx/BitChord/pull/905) · [Setting to hide the output / Listen Together pill](https://github.com/kushagrasinghx/BitChord/pull/906) · [Outside shuffle buttons use the app's shuffle, not ExoPlayer's](https://github.com/kushagrasinghx/BitChord/pull/1554)
 - **[leancodepl/marionette_mcp](https://github.com/leancodepl/marionette_mcp)** · [Time out connect when the VM service stops answering](https://github.com/leancodepl/marionette_mcp/pull/143)
-- **[leancodepl/patrol](https://github.com/leancodepl/patrol)** · [Document the --ios option for iOS Simulator runs](https://github.com/leancodepl/patrol/pull/3327) · [Resolve dependencies in gen_from_schema](https://github.com/leancodepl/patrol/pull/3330)
+- **[leancodepl/patrol](https://github.com/leancodepl/patrol)** · [Document the --ios option for iOS Simulator runs](https://github.com/leancodepl/patrol/pull/3327) · [Escape test bundle import aliases that clash with Dart names](https://github.com/leancodepl/patrol/pull/3328) · [Resolve dependencies in gen_from_schema](https://github.com/leancodepl/patrol/pull/3330)
 - **[open-telemetry/opentelemetry-kotlin](https://github.com/open-telemetry/opentelemetry-kotlin)** · [Use the default config when a tracer or logger configurator throws](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1661) · [Report the first baggage entry dropped by the 180-entry limit](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1698) · [Return false from Scope.detach() when it is out of order](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1699)
 - **[powersync-ja/powersync.dart](https://github.com/powersync-ja/powersync.dart)** · [Reconnect when the sync stream stops receiving data](https://github.com/powersync-ja/powersync.dart/pull/523)
 - **[rrousselGit/freezed](https://github.com/rrousselGit/freezed)** · [Enable freezed_lint in the Freezed example](https://github.com/rrousselGit/freezed/pull/1383)
@@ -172,4 +173,4 @@ If you're hiring for a mobile team where engineers own features end to end, I'd 
 
 [Email](mailto:uveshmenpur.03@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammaduvesh/) · [Portfolio](https://uveshm003.github.io/)
 
-<sub>The numbers & PR list update daily. Last change on <!-- auto:date -->16 Dec 2026<!-- /auto:date -->.</sub>
+<sub>The numbers & PR list update daily. Last change on <!-- auto:date -->17 Dec 2026<!-- /auto:date -->.</sub>
