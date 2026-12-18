@@ -15,7 +15,7 @@ Right now I'm the main app developer on SyncIT at Halma India, which I took from
 <!-- auto:numbers-chart -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg" />
-  <img src="assets/numbers-light.svg" alt="5 older apps replaced by SyncIT at Halma India. SyncIT 30 to 35% faster after a query and loading rework. 12+ subscription apps shipped at Kaymatech on five platforms, with 5 to 6% of users going premium. 6 apps brought to Windows with in-app purchases I built. 52 PRs merged upstream across 32 projects." />
+  <img src="assets/numbers-light.svg" alt="5 older apps replaced by SyncIT at Halma India. SyncIT 30 to 35% faster after a query and loading rework. 12+ subscription apps shipped at Kaymatech on five platforms, with 5 to 6% of users going premium. 6 apps brought to Windows with in-app purchases I built. 54 PRs merged upstream across 32 projects." />
 </picture>
 <!-- /auto:numbers-chart -->
 
@@ -86,7 +86,7 @@ I fix bugs in the libraries I use, mostly Dart, Flutter & Kotlin. I keep it simp
 <!-- auto:oss-chart -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg" />
-  <img src="assets/oss-light.svg" alt="Merged upstream PRs by language: Dart and Flutter 40, Kotlin and Android 9, Swift 1, Other 2. 52 in total." />
+  <img src="assets/oss-light.svg" alt="Merged upstream PRs by language: Dart and Flutter 42, Kotlin and Android 9, Swift 1, Other 2. 54 in total." />
 </picture>
 <!-- /auto:oss-chart -->
 
@@ -109,7 +109,7 @@ I fix bugs in the libraries I use, mostly Dart, Flutter & Kotlin. I keep it simp
 - **[agntcy/dir](https://github.com/agntcy/dir)** · [Warn when runtime.adapter.type is ignored](https://github.com/agntcy/dir/pull/2534) · [Name the server address in connection errors](https://github.com/agntcy/dir/pull/2535)
 - **[alessonqueirozdev-hub/flutter_notemus](https://github.com/alessonqueirozdev-hub/flutter_notemus)** · [Read and write the common/cut time symbol](https://github.com/alessonqueirozdev-hub/flutter_notemus/pull/66) · [Read isFreeTime and additiveGroups from JSON](https://github.com/alessonqueirozdev-hub/flutter_notemus/pull/67) · [Warn on the last four silent MusicXML cases](https://github.com/alessonqueirozdev-hub/flutter_notemus/pull/70)
 - **[AntennaPod/AntennaPod](https://github.com/AntennaPod/AntennaPod)** · [Mark skipped episodes as played again](https://github.com/AntennaPod/AntennaPod/pull/8950)
-- **[dart-frog-dev/dart_frog](https://github.com/dart-frog-dev/dart_frog)** · [Restore the terminal before closing stdin in dev](https://github.com/dart-frog-dev/dart_frog/pull/2006)
+- **[dart-frog-dev/dart_frog](https://github.com/dart-frog-dev/dart_frog)** · [Parse cookies containing separators](https://github.com/dart-frog-dev/dart_frog/pull/1983) · [Restore the terminal before closing stdin in dev](https://github.com/dart-frog-dev/dart_frog/pull/2006)
 - **[dart-lang/core](https://github.com/dart-lang/core)** · [Allow dots in option names](https://github.com/dart-lang/core/pull/1080)
 - **[dart-lang/dart_style](https://github.com/dart-lang/dart_style)** · [Don't crash on a doc comment in a for loop header](https://github.com/dart-lang/dart_style/pull/1926)
 - **[dart-lang/dartdoc](https://github.com/dart-lang/dartdoc)** · [Print help and version from the standalone dartdoc executable](https://github.com/dart-lang/dartdoc/pull/4336) · [Don't treat static methods as overrides](https://github.com/dart-lang/dartdoc/pull/4350)
@@ -133,7 +133,7 @@ I fix bugs in the libraries I use, mostly Dart, Flutter & Kotlin. I keep it simp
 - **[rrousselGit/freezed](https://github.com/rrousselGit/freezed)** · [Enable freezed_lint in the Freezed example](https://github.com/rrousselGit/freezed/pull/1383)
 - **[rrousselGit/riverpod](https://github.com/rrousselGit/riverpod)** · [Make the AsyncValueIsLoadingException constructor public](https://github.com/rrousselGit/riverpod/pull/4944) · [Allow build 5 in riverpod_generator](https://github.com/rrousselGit/riverpod/pull/4945)
 - **[schultek/jaspr](https://github.com/schultek/jaspr)** · [Render an infinite animation count as `infinite`](https://github.com/schultek/jaspr/pull/1020) · [Let renderComponent run outside its package](https://github.com/schultek/jaspr/pull/1050) · [Export NotificationListener from package:jaspr](https://github.com/schultek/jaspr/pull/1051)
-- **[serverpod/serverpod](https://github.com/serverpod/serverpod)** · [Skip error reporting when sending on an already closed method stream websocket](https://github.com/serverpod/serverpod/pull/5905)
+- **[serverpod/serverpod](https://github.com/serverpod/serverpod)** · [Skip error reporting when sending on an already closed method stream websocket](https://github.com/serverpod/serverpod/pull/5905) · [Bump `googleapis` to accept `19.x`](https://github.com/serverpod/serverpod/pull/6149)
 - **[simolus3/drift](https://github.com/simolus3/drift)** · [Remove comma after moved insert mode argument](https://github.com/simolus3/drift/pull/3890)
 - **[SirusCodes/Heartry](https://github.com/SirusCodes/Heartry)** · [Keep changelog dialog buttons visible on narrow screens](https://github.com/SirusCodes/Heartry/pull/18) · [Wait for shared images to be written before sharing](https://github.com/SirusCodes/Heartry/pull/19)
 - **[VeryGoodOpenSource/very_good_cli](https://github.com/VeryGoodOpenSource/very_good_cli)** · [Make the TestEvent extension unnamed](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1872) · [Cover the FileSystemException branch of _expandMembers on every platform](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1873) · [Make the workspace-not-found tests independent of the machine](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1874)
@@ -173,4 +173,4 @@ If you're hiring for a mobile team where engineers own features end to end, I'd 
 
 [Email](mailto:uveshmenpur.03@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammaduvesh/) · [Portfolio](https://uveshm003.github.io/)
 
-<sub>The numbers & PR list update daily. Last change on <!-- auto:date -->17 Dec 2026<!-- /auto:date -->.</sub>
+<sub>The numbers & PR list update daily. Last change on <!-- auto:date -->18 Dec 2026<!-- /auto:date -->.</sub>
