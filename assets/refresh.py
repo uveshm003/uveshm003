@@ -27,7 +27,8 @@ import charts
 README = Path(__file__).resolve().parent.parent / "README.md"
 USER = "uveshm003"
 ANCHOR = f"{USER}/anchor-android"
-MERGED = f"author:{USER} is:pr is:merged -user:{USER}"
+# "Upstream" means other people's projects, so my own account and orgs don't count.
+MERGED = f"author:{USER} is:pr is:merged -user:{USER} -org:lumaviz"
 
 # Anything not listed here is counted as "Other", which always comes last.
 LANGUAGES = {"Dart": "Dart & Flutter", "Kotlin": "Kotlin & Android", "Java": "Kotlin & Android", "Swift": "Swift"}

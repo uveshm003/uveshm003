@@ -15,11 +15,11 @@ Right now I'm the main app developer on SyncIT at Halma India, which I took from
 <!-- auto:numbers-chart -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg" />
-  <img src="assets/numbers-light.svg" alt="5 older apps replaced by SyncIT at Halma India. SyncIT 30 to 35% faster after a query and loading rework. 12+ subscription apps shipped at Kaymatech on five platforms, with 5 to 6% of users going premium. 6 apps brought to Windows with in-app purchases I built. 57 PRs merged upstream across 34 projects." />
+  <img src="assets/numbers-light.svg" alt="5 older apps replaced by SyncIT at Halma India. SyncIT 30 to 35% faster after a query and loading rework. 12+ subscription apps shipped at Kaymatech on five platforms, with 5 to 6% of users going premium. 6 apps brought to Windows with in-app purchases I built. 59 PRs merged upstream across 34 projects." />
 </picture>
 <!-- /auto:numbers-chart -->
 
-<sub>The work numbers come from closed-source apps, so there are no links for those, but I'm happy to walk you through any of them. The open-source PRs are [all public](https://github.com/search?q=author%3Auveshm003+is%3Apr+is%3Amerged+-user%3Auveshm003&type=pullrequests).</sub>
+<sub>The work numbers come from closed-source apps, so there are no links for those, but I'm happy to walk you through any of them. The open-source PRs are [all public](https://github.com/search?q=author%3Auveshm003+is%3Apr+is%3Amerged+-user%3Auveshm003+-org%3Alumaviz&type=pullrequests).</sub>
 
 ## 💼 Work
 
@@ -73,33 +73,34 @@ Latest release: <!-- auto:anchor-release -->[v0.2.0](https://github.com/uveshm00
 ### Smaller things
 
 - [QuickServe](https://github.com/uveshm003/quickserve): a home-services marketplace. Flutter app, Spring Boot API, queue-based order dispatch & server-verified Razorpay payments.
-- [SpeakUp](https://github.com/uveshm003/speakup): an offline Flutter app for practising spoken English, on all six Flutter platforms.
+- [SpeakUp](https://github.com/uveshm003/speakup): an offline-first Flutter app for practising spoken English, on Android, iOS & desktop.
 - [Mosaic](https://github.com/uveshm003/mosaic): the CMS-driven platform behind [my portfolio](https://uveshm003.github.io/). Runs accessibility & performance checks before every deploy.
 - [AI Dev Toolkit](https://github.com/uveshm003/ai-dev-toolkit) <img src="https://img.shields.io/github/stars/uveshm003/ai-dev-toolkit?style=flat-square&color=C98A12&label=%E2%98%85" alt="GitHub stars" />: my ranked list of skills, plugins & MCP servers for AI coding agents, with install commands.
 
 ## 🤝 Open source
 
-<a href="https://github.com/search?q=author%3Auveshm003+is%3Apr+is%3Amerged+-user%3Auveshm003&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3Auveshm003%20is%3Apr%20is%3Amerged%20-user%3Auveshm003&label=merged&color=0E7C6B&labelColor=0B1F2A&style=flat-square" alt="Merged upstream, live count" /></a>
+<a href="https://github.com/search?q=author%3Auveshm003+is%3Apr+is%3Amerged+-user%3Auveshm003+-org%3Alumaviz&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3Auveshm003%20is%3Apr%20is%3Amerged%20-user%3Auveshm003%20-org%3Alumaviz&label=merged&color=0E7C6B&labelColor=0B1F2A&style=flat-square" alt="Merged upstream, live count" /></a>
 
 I fix bugs in the libraries I use, mostly Dart, Flutter & Kotlin. I keep it simple: pick a confirmed issue, reproduce it on main, fix one thing, add a test. Only merged PRs are listed here.
 
 <!-- auto:oss-chart -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg" />
-  <img src="assets/oss-light.svg" alt="Merged upstream PRs by language: Dart and Flutter 45, Kotlin and Android 9, Swift 1, Other 2. 57 in total." />
+  <img src="assets/oss-light.svg" alt="Merged upstream PRs by language: Dart and Flutter 47, Kotlin and Android 9, Swift 1, Other 2. 59 in total." />
 </picture>
 <!-- /auto:oss-chart -->
 
 | Project | What I fixed |
 | --- | --- |
 | [PowerSync](https://github.com/powersync-ja/powersync.dart) <sub>offline sync for Flutter</sub> | [Reconnect when the sync stream stops receiving data](https://github.com/powersync-ja/powersync.dart/pull/523) |
+| [flutter_stripe](https://github.com/flutter-stripe/flutter_stripe) <sub>1k+ ★</sub> | [Add `onBehalfOf` to `IntentConfiguration`, which the native side already read but Dart never sent](https://github.com/flutter-stripe/flutter_stripe/pull/2523) |
 | [mobile_scanner](https://github.com/juliansteenbakker/mobile_scanner) <sub>1k+ ★</sub> | [Cancel a pending camera start on stop & clear the camera on release (Android)](https://github.com/juliansteenbakker/mobile_scanner/pull/1886) |
 | [GRDB.swift](https://github.com/groue/GRDB.swift) <sub>8k+ ★</sub> | [Ignore interruptions when entering read-only mode](https://github.com/groue/GRDB.swift/pull/1900), [shipped in v7.12.1](https://github.com/groue/GRDB.swift/pull/1900#issuecomment-7275277934) |
 | [dart_style](https://github.com/dart-lang/dart_style) <sub>the Dart formatter</sub> | [Don't crash on a doc comment in a for-loop header](https://github.com/dart-lang/dart_style/pull/1926) |
 | [OpenTelemetry Kotlin](https://github.com/open-telemetry/opentelemetry-kotlin) | [Fall back to the default config when a configurator throws](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1661), plus [two](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1698) [more](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1699) |
 | [Serverpod](https://github.com/serverpod/serverpod) <sub>3k+ ★</sub> | [Skip error reporting on an already closed method-stream websocket](https://github.com/serverpod/serverpod/pull/5905) |
-| [Dart Frog](https://github.com/dart-frog-dev/dart_frog) <sub>2k+ ★</sub> | [Restore the terminal before closing stdin in `dart_frog dev`](https://github.com/dart-frog-dev/dart_frog/pull/2006) |
-| [BitChord](https://github.com/kushagrasinghx/BitChord) <sub>8k+ ★</sub> | 4 player and lyrics fixes, like [the outside shuffle buttons](https://github.com/kushagrasinghx/BitChord/pull/1554) |
+| [Obtainium](https://github.com/ImranR98/Obtainium) <sub>22k+ ★</sub> | [Apply the minimum update age to apps that have no release yet](https://github.com/ImranR98/Obtainium/pull/3555) |
+| [BitChord](https://github.com/kushagrasinghx/BitChord) <sub>9k+ ★</sub> | 4 player & lyrics PRs, like [the outside shuffle buttons](https://github.com/kushagrasinghx/BitChord/pull/1554) |
 
 <details>
 <summary>All merged PRs, by project</summary>
@@ -116,7 +117,7 @@ I fix bugs in the libraries I use, mostly Dart, Flutter & Kotlin. I keep it simp
 - **[dart-lang/ecosystem](https://github.com/dart-lang/ecosystem)** · [Accept empty check lists in bin/health.dart](https://github.com/dart-lang/ecosystem/pull/486)
 - **[dart-lang/shelf](https://github.com/dart-lang/shelf)** · [shelf_static: ignore invalid If-Modified-Since headers](https://github.com/dart-lang/shelf/pull/557)
 - **[dart-lang/test](https://github.com/dart-lang/test)** · [Parse upper-case units in Timeout.parse](https://github.com/dart-lang/test/pull/2817)
-- **[dart-lang/tools](https://github.com/dart-lang/tools)** · [Fix :empty and :blank matching the wrong elements](https://github.com/dart-lang/tools/pull/2734) · [Print `||` in `UnionSelector.toString()`](https://github.com/dart-lang/tools/pull/2735) · [Don't use runtimeType in toString](https://github.com/dart-lang/tools/pull/2961)
+- **[dart-lang/tools](https://github.com/dart-lang/tools)** · [Fix :empty and :blank matching the wrong elements](https://github.com/dart-lang/tools/pull/2734) · [Print `||` in `UnionSelector.toString()`](https://github.com/dart-lang/tools/pull/2735) · [Handle escape sequences split across input chunks](https://github.com/dart-lang/tools/pull/2736) · [Don't use runtimeType in toString](https://github.com/dart-lang/tools/pull/2961)
 - **[felangel/bloc](https://github.com/felangel/bloc)** · [Don't split digits in `prefer_file_naming_conventions`](https://github.com/felangel/bloc/pull/4910)
 - **[flutter-stripe/flutter_stripe](https://github.com/flutter-stripe/flutter_stripe)** · [Add onBehalfOf to IntentConfiguration](https://github.com/flutter-stripe/flutter_stripe/pull/2523)
 - **[googleapis/google-cloud-dart](https://github.com/googleapis/google-cloud-dart)** · [Reject cyclic maps and lists in WktValue.fromJson](https://github.com/googleapis/google-cloud-dart/pull/412) · [Look up the default project ID on first use](https://github.com/googleapis/google-cloud-dart/pull/452)
@@ -138,7 +139,7 @@ I fix bugs in the libraries I use, mostly Dart, Flutter & Kotlin. I keep it simp
 - **[serverpod/una](https://github.com/serverpod/una)** · [An OTP slot draws the border its decoration gives it](https://github.com/serverpod/una/pull/14)
 - **[simolus3/drift](https://github.com/simolus3/drift)** · [Remove comma after moved insert mode argument](https://github.com/simolus3/drift/pull/3890)
 - **[SirusCodes/Heartry](https://github.com/SirusCodes/Heartry)** · [Keep changelog dialog buttons visible on narrow screens](https://github.com/SirusCodes/Heartry/pull/18) · [Wait for shared images to be written before sharing](https://github.com/SirusCodes/Heartry/pull/19)
-- **[VeryGoodOpenSource/very_good_cli](https://github.com/VeryGoodOpenSource/very_good_cli)** · [Make the TestEvent extension unnamed](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1872) · [Cover the FileSystemException branch of _expandMembers on every platform](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1873) · [Make the workspace-not-found tests independent of the machine](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1874)
+- **[VeryGoodOpenSource/very_good_cli](https://github.com/VeryGoodOpenSource/very_good_cli)** · [Make the TestEvent extension unnamed](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1872) · [Cover the FileSystemException branch of _expandMembers on every platform](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1873) · [Make the workspace-not-found tests independent of the machine](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1874) · [Remove the file-wide lint suppressions in usage tests](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1875)
 - **[VeryGoodOpenSource/very_good_test_runner](https://github.com/VeryGoodOpenSource/very_good_test_runner)** · [Parse test events split across stdout chunks](https://github.com/VeryGoodOpenSource/very_good_test_runner/pull/66)
 
 <!-- /auto:merged-list -->
@@ -166,7 +167,7 @@ I fix bugs in the libraries I use, mostly Dart, Flutter & Kotlin. I keep it simp
 ## 🌱 Right now
 
 - 🎯 Looking for an SDE-2 role in Flutter or native Android.
-- ⚓ Adding Shorts & Reels blocking to Anchor, so you can keep YouTube & Instagram without the endless feed.
+- ⚓ Teaching Anchor to block the endless feed without blocking the whole app. YouTube Shorts works on main, Instagram Reels is next.
 - 🗾 Learning Japanese & French, slowly.
 
 ## 📫 Say hi
