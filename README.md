@@ -15,7 +15,7 @@ Right now I'm the main app developer on SyncIT at Halma India, which I took from
 <!-- auto:numbers-chart -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg" />
-  <img src="assets/numbers-light.svg" alt="5 older apps replaced by SyncIT at Halma India. SyncIT 30 to 35% faster after a query and loading rework. 12+ subscription apps shipped at Kaymatech on five platforms, with 5 to 6% of users going premium. 6 apps brought to Windows with in-app purchases I built. 54 PRs merged upstream across 32 projects." />
+  <img src="assets/numbers-light.svg" alt="5 older apps replaced by SyncIT at Halma India. SyncIT 30 to 35% faster after a query and loading rework. 12+ subscription apps shipped at Kaymatech on five platforms, with 5 to 6% of users going premium. 6 apps brought to Windows with in-app purchases I built. 57 PRs merged upstream across 34 projects." />
 </picture>
 <!-- /auto:numbers-chart -->
 
@@ -86,7 +86,7 @@ I fix bugs in the libraries I use, mostly Dart, Flutter & Kotlin. I keep it simp
 <!-- auto:oss-chart -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg" />
-  <img src="assets/oss-light.svg" alt="Merged upstream PRs by language: Dart and Flutter 42, Kotlin and Android 9, Swift 1, Other 2. 54 in total." />
+  <img src="assets/oss-light.svg" alt="Merged upstream PRs by language: Dart and Flutter 45, Kotlin and Android 9, Swift 1, Other 2. 57 in total." />
 </picture>
 <!-- /auto:oss-chart -->
 
@@ -118,7 +118,8 @@ I fix bugs in the libraries I use, mostly Dart, Flutter & Kotlin. I keep it simp
 - **[dart-lang/test](https://github.com/dart-lang/test)** · [Parse upper-case units in Timeout.parse](https://github.com/dart-lang/test/pull/2817)
 - **[dart-lang/tools](https://github.com/dart-lang/tools)** · [Fix :empty and :blank matching the wrong elements](https://github.com/dart-lang/tools/pull/2734) · [Print `||` in `UnionSelector.toString()`](https://github.com/dart-lang/tools/pull/2735) · [Don't use runtimeType in toString](https://github.com/dart-lang/tools/pull/2961)
 - **[felangel/bloc](https://github.com/felangel/bloc)** · [Don't split digits in `prefer_file_naming_conventions`](https://github.com/felangel/bloc/pull/4910)
-- **[googleapis/google-cloud-dart](https://github.com/googleapis/google-cloud-dart)** · [Reject cyclic maps and lists in WktValue.fromJson](https://github.com/googleapis/google-cloud-dart/pull/412)
+- **[flutter-stripe/flutter_stripe](https://github.com/flutter-stripe/flutter_stripe)** · [Add onBehalfOf to IntentConfiguration](https://github.com/flutter-stripe/flutter_stripe/pull/2523)
+- **[googleapis/google-cloud-dart](https://github.com/googleapis/google-cloud-dart)** · [Reject cyclic maps and lists in WktValue.fromJson](https://github.com/googleapis/google-cloud-dart/pull/412) · [Look up the default project ID on first use](https://github.com/googleapis/google-cloud-dart/pull/452)
 - **[groue/GRDB.swift](https://github.com/groue/GRDB.swift)** · [Ignore interruptions when entering the read-only mode](https://github.com/groue/GRDB.swift/pull/1900)
 - **[ImranR98/Obtainium](https://github.com/ImranR98/Obtainium)** · [Apply the minimum update age to apps that have no release yet](https://github.com/ImranR98/Obtainium/pull/3555)
 - **[jonasbark/flutter_in_app_update](https://github.com/jonasbark/flutter_in_app_update)** · [Remove the package attribute from the Android manifest](https://github.com/jonasbark/flutter_in_app_update/pull/143)
@@ -134,6 +135,7 @@ I fix bugs in the libraries I use, mostly Dart, Flutter & Kotlin. I keep it simp
 - **[rrousselGit/riverpod](https://github.com/rrousselGit/riverpod)** · [Make the AsyncValueIsLoadingException constructor public](https://github.com/rrousselGit/riverpod/pull/4944) · [Allow build 5 in riverpod_generator](https://github.com/rrousselGit/riverpod/pull/4945)
 - **[schultek/jaspr](https://github.com/schultek/jaspr)** · [Render an infinite animation count as `infinite`](https://github.com/schultek/jaspr/pull/1020) · [Let renderComponent run outside its package](https://github.com/schultek/jaspr/pull/1050) · [Export NotificationListener from package:jaspr](https://github.com/schultek/jaspr/pull/1051)
 - **[serverpod/serverpod](https://github.com/serverpod/serverpod)** · [Skip error reporting when sending on an already closed method stream websocket](https://github.com/serverpod/serverpod/pull/5905) · [Bump `googleapis` to accept `19.x`](https://github.com/serverpod/serverpod/pull/6149)
+- **[serverpod/una](https://github.com/serverpod/una)** · [An OTP slot draws the border its decoration gives it](https://github.com/serverpod/una/pull/14)
 - **[simolus3/drift](https://github.com/simolus3/drift)** · [Remove comma after moved insert mode argument](https://github.com/simolus3/drift/pull/3890)
 - **[SirusCodes/Heartry](https://github.com/SirusCodes/Heartry)** · [Keep changelog dialog buttons visible on narrow screens](https://github.com/SirusCodes/Heartry/pull/18) · [Wait for shared images to be written before sharing](https://github.com/SirusCodes/Heartry/pull/19)
 - **[VeryGoodOpenSource/very_good_cli](https://github.com/VeryGoodOpenSource/very_good_cli)** · [Make the TestEvent extension unnamed](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1872) · [Cover the FileSystemException branch of _expandMembers on every platform](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1873) · [Make the workspace-not-found tests independent of the machine](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1874)
@@ -173,4 +175,4 @@ If you're hiring for a mobile team where engineers own features end to end, I'd 
 
 [Email](mailto:uveshmenpur.03@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammaduvesh/) · [Portfolio](https://uveshm003.github.io/)
 
-<sub>The numbers & PR list update daily. Last change on <!-- auto:date -->18 Dec 2026<!-- /auto:date -->.</sub>
+<sub>The numbers & PR list update daily. Last change on <!-- auto:date -->22 Dec 2026<!-- /auto:date -->.</sub>
