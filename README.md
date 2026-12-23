@@ -8,7 +8,7 @@ Right now I'm the main app developer on SyncIT at Halma India, which I took from
 
 **Open to** SDE-2 roles in Flutter or native Android. Bengaluru, Hyderabad, Pune, Mumbai, Ahmedabad or remote.
 
-[Email](mailto:uveshmenpur.03@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammaduvesh/) · [Portfolio](https://uveshm003.github.io/)
+[Email](mailto:uveshmenpur.03@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammaduvesh/) · [Portfolio](https://uveshmenpur-flutter.vercel.app/)
 
 ## 📊 By the numbers
 
@@ -74,7 +74,7 @@ Latest release: <!-- auto:anchor-release -->[v0.2.0](https://github.com/uveshm00
 
 - [QuickServe](https://github.com/uveshm003/quickserve): a home-services marketplace. Flutter app, Spring Boot API, queue-based order dispatch & server-verified Razorpay payments.
 - [SpeakUp](https://github.com/uveshm003/speakup): an offline-first Flutter app for practising spoken English, on Android, iOS & desktop.
-- [Mosaic](https://github.com/uveshm003/mosaic): the CMS-driven platform behind [my portfolio](https://uveshm003.github.io/). Runs accessibility & performance checks before every deploy.
+- [Mosaic](https://github.com/uveshm003/mosaic): the CMS-driven platform behind [my portfolio](https://uveshmenpur-flutter.vercel.app/). Runs accessibility & performance checks before every deploy.
 - [AI Dev Toolkit](https://github.com/uveshm003/ai-dev-toolkit) <img src="https://img.shields.io/github/stars/uveshm003/ai-dev-toolkit?style=flat-square&color=C98A12&label=%E2%98%85" alt="GitHub stars" />: my ranked list of skills, plugins & MCP servers for AI coding agents, with install commands.
 
 ## 🤝 Open source
@@ -174,6 +174,6 @@ I fix bugs in the libraries I use, mostly Dart, Flutter & Kotlin. I keep it simp
 
 If you're hiring for a mobile team where engineers own features end to end, I'd love to hear about it. I also take the odd freelance project. And I'm always up for a chat about offline-first apps, subscriptions or getting the most out of AI tools.
 
-[Email](mailto:uveshmenpur.03@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammaduvesh/) · [Portfolio](https://uveshm003.github.io/)
+[Email](mailto:uveshmenpur.03@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammaduvesh/) · [Portfolio](https://uveshmenpur-flutter.vercel.app/)
 
 <sub>The numbers & PR list update daily. Last change on <!-- auto:date -->22 Dec 2026<!-- /auto:date -->.</sub>
