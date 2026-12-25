@@ -15,7 +15,7 @@ Right now I'm the main app developer on SyncIT at Halma India, which I took from
 <!-- auto:numbers-chart -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg" />
-  <img src="assets/numbers-light.svg" alt="5 older apps replaced by SyncIT at Halma India. SyncIT 30 to 35% faster after a query and loading rework. 12+ subscription apps shipped at Kaymatech on five platforms, with 5 to 6% of users going premium. 6 apps brought to Windows with in-app purchases I built. 59 PRs merged upstream across 34 projects." />
+  <img src="assets/numbers-light.svg" alt="5 older apps replaced by SyncIT at Halma India. SyncIT 30 to 35% faster after a query and loading rework. 12+ subscription apps shipped at Kaymatech on five platforms, with 5 to 6% of users going premium. 6 apps brought to Windows with in-app purchases I built. 60 PRs merged upstream across 34 projects." />
 </picture>
 <!-- /auto:numbers-chart -->
 
@@ -86,7 +86,7 @@ I fix bugs in the libraries I use, mostly Dart, Flutter & Kotlin. I keep it simp
 <!-- auto:oss-chart -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg" />
-  <img src="assets/oss-light.svg" alt="Merged upstream PRs by language: Dart and Flutter 47, Kotlin and Android 9, Swift 1, Other 2. 59 in total." />
+  <img src="assets/oss-light.svg" alt="Merged upstream PRs by language: Dart and Flutter 48, Kotlin and Android 9, Swift 1, Other 2. 60 in total." />
 </picture>
 <!-- /auto:oss-chart -->
 
@@ -127,7 +127,6 @@ I fix bugs in the libraries I use, mostly Dart, Flutter & Kotlin. I keep it simp
 - **[juliansteenbakker/mobile_scanner](https://github.com/juliansteenbakker/mobile_scanner)** · [Opt in to experimental CameraX APIs so lintDebug passes](https://github.com/juliansteenbakker/mobile_scanner/pull/1852) · [Cancel a pending start on stop and clear the camera on release](https://github.com/juliansteenbakker/mobile_scanner/pull/1886)
 - **[kevmoo/analytica.dart](https://github.com/kevmoo/analytica.dart)** · [Ignore directives mentioned in doc comments in CommentDirectiveParser](https://github.com/kevmoo/analytica.dart/pull/205)
 - **[Kotlin/dokka](https://github.com/Kotlin/dokka)** · [Keep the CommentTable style on the table, not on its cells](https://github.com/Kotlin/dokka/pull/4637)
-- **[kushagrasinghx/BitChord](https://github.com/kushagrasinghx/BitChord)** · [Treat KuGou's "纯音乐，请欣赏" notice as no lyrics](https://github.com/kushagrasinghx/BitChord/pull/898) · [Point the swipe hint the way the swipe skips](https://github.com/kushagrasinghx/BitChord/pull/905) · [Setting to hide the output / Listen Together pill](https://github.com/kushagrasinghx/BitChord/pull/906) · [Outside shuffle buttons use the app's shuffle, not ExoPlayer's](https://github.com/kushagrasinghx/BitChord/pull/1554)
 - **[leancodepl/marionette_mcp](https://github.com/leancodepl/marionette_mcp)** · [Time out connect when the VM service stops answering](https://github.com/leancodepl/marionette_mcp/pull/143)
 - **[leancodepl/patrol](https://github.com/leancodepl/patrol)** · [Document the --ios option for iOS Simulator runs](https://github.com/leancodepl/patrol/pull/3327) · [Escape test bundle import aliases that clash with Dart names](https://github.com/leancodepl/patrol/pull/3328) · [Resolve dependencies in gen_from_schema](https://github.com/leancodepl/patrol/pull/3330)
 - **[open-telemetry/opentelemetry-kotlin](https://github.com/open-telemetry/opentelemetry-kotlin)** · [Use the default config when a tracer or logger configurator throws](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1661) · [Report the first baggage entry dropped by the 180-entry limit](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1698) · [Return false from Scope.detach() when it is out of order](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1699)
@@ -137,8 +136,9 @@ I fix bugs in the libraries I use, mostly Dart, Flutter & Kotlin. I keep it simp
 - **[schultek/jaspr](https://github.com/schultek/jaspr)** · [Render an infinite animation count as `infinite`](https://github.com/schultek/jaspr/pull/1020) · [Let renderComponent run outside its package](https://github.com/schultek/jaspr/pull/1050) · [Export NotificationListener from package:jaspr](https://github.com/schultek/jaspr/pull/1051)
 - **[serverpod/serverpod](https://github.com/serverpod/serverpod)** · [Skip error reporting when sending on an already closed method stream websocket](https://github.com/serverpod/serverpod/pull/5905) · [Bump `googleapis` to accept `19.x`](https://github.com/serverpod/serverpod/pull/6149)
 - **[serverpod/una](https://github.com/serverpod/una)** · [An OTP slot draws the border its decoration gives it](https://github.com/serverpod/una/pull/14)
-- **[simolus3/drift](https://github.com/simolus3/drift)** · [Remove comma after moved insert mode argument](https://github.com/simolus3/drift/pull/3890)
+- **[simolus3/drift](https://github.com/simolus3/drift)** · [Remove comma after moved insert mode argument](https://github.com/simolus3/drift/pull/3890) · [Wait for running transactions before reopening a database](https://github.com/simolus3/drift/pull/3941)
 - **[SirusCodes/Heartry](https://github.com/SirusCodes/Heartry)** · [Keep changelog dialog buttons visible on narrow screens](https://github.com/SirusCodes/Heartry/pull/18) · [Wait for shared images to be written before sharing](https://github.com/SirusCodes/Heartry/pull/19)
+- **[TeamBitChord/BitChord](https://github.com/TeamBitChord/BitChord)** · [Treat KuGou's "纯音乐，请欣赏" notice as no lyrics](https://github.com/TeamBitChord/BitChord/pull/898) · [Point the swipe hint the way the swipe skips](https://github.com/TeamBitChord/BitChord/pull/905) · [Setting to hide the output / Listen Together pill](https://github.com/TeamBitChord/BitChord/pull/906) · [Outside shuffle buttons use the app's shuffle, not ExoPlayer's](https://github.com/TeamBitChord/BitChord/pull/1554)
 - **[VeryGoodOpenSource/very_good_cli](https://github.com/VeryGoodOpenSource/very_good_cli)** · [Make the TestEvent extension unnamed](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1872) · [Cover the FileSystemException branch of _expandMembers on every platform](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1873) · [Make the workspace-not-found tests independent of the machine](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1874) · [Remove the file-wide lint suppressions in usage tests](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1875)
 - **[VeryGoodOpenSource/very_good_test_runner](https://github.com/VeryGoodOpenSource/very_good_test_runner)** · [Parse test events split across stdout chunks](https://github.com/VeryGoodOpenSource/very_good_test_runner/pull/66)
 
@@ -176,4 +176,4 @@ If you're hiring for a mobile team where engineers own features end to end, I'd 
 
 [Email](mailto:uveshmenpur.03@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammaduvesh/) · [Portfolio](https://uveshmenpur-flutter.vercel.app/)
 
-<sub>The numbers & PR list update daily. Last change on <!-- auto:date -->22 Dec 2026<!-- /auto:date -->.</sub>
+<sub>The numbers & PR list update daily. Last change on <!-- auto:date -->25 Dec 2026<!-- /auto:date -->.</sub>
