@@ -15,7 +15,7 @@ Right now I'm the main app developer on SyncIT at Halma India, which I took from
 <!-- auto:numbers-chart -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg" />
-  <img src="assets/numbers-light.svg" alt="5 older apps replaced by SyncIT at Halma India. SyncIT 30 to 35% faster after a query and loading rework. 12+ subscription apps shipped at Kaymatech on five platforms, with 5 to 6% of users going premium. 6 apps brought to Windows with in-app purchases I built. 61 PRs merged upstream across 35 projects." />
+  <img src="assets/numbers-light.svg" alt="5 older apps replaced by SyncIT at Halma India. SyncIT 30 to 35% faster after a query and loading rework. 12+ subscription apps shipped at Kaymatech on five platforms, with 5 to 6% of users going premium. 6 apps brought to Windows with in-app purchases I built. 62 PRs merged upstream across 35 projects." />
 </picture>
 <!-- /auto:numbers-chart -->
 
@@ -86,7 +86,7 @@ I fix bugs in the libraries I use, mostly Dart, Flutter & Kotlin. I keep it simp
 <!-- auto:oss-chart -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg" />
-  <img src="assets/oss-light.svg" alt="Merged upstream PRs by language: Dart and Flutter 49, Kotlin and Android 9, Swift 1, Other 2. 61 in total." />
+  <img src="assets/oss-light.svg" alt="Merged upstream PRs by language: Dart and Flutter 50, Kotlin and Android 9, Swift 1, Other 2. 62 in total." />
 </picture>
 <!-- /auto:oss-chart -->
 
@@ -112,7 +112,7 @@ I fix bugs in the libraries I use, mostly Dart, Flutter & Kotlin. I keep it simp
 - **[AntennaPod/AntennaPod](https://github.com/AntennaPod/AntennaPod)** · [Mark skipped episodes as played again](https://github.com/AntennaPod/AntennaPod/pull/8950)
 - **[cfug/dio](https://github.com/cfug/dio)** · [🐛 Don't report `withCredentials` as a CORS preflight trigger](https://github.com/cfug/dio/pull/2635)
 - **[dart-frog-dev/dart_frog](https://github.com/dart-frog-dev/dart_frog)** · [Parse cookies containing separators](https://github.com/dart-frog-dev/dart_frog/pull/1983) · [Restore the terminal before closing stdin in dev](https://github.com/dart-frog-dev/dart_frog/pull/2006)
-- **[dart-lang/core](https://github.com/dart-lang/core)** · [Allow dots in option names](https://github.com/dart-lang/core/pull/1080)
+- **[dart-lang/core](https://github.com/dart-lang/core)** · [Fix RangeError in FixedDateTimeFormatter on short input](https://github.com/dart-lang/core/pull/1041) · [Allow dots in option names](https://github.com/dart-lang/core/pull/1080)
 - **[dart-lang/dart_style](https://github.com/dart-lang/dart_style)** · [Don't crash on a doc comment in a for loop header](https://github.com/dart-lang/dart_style/pull/1926)
 - **[dart-lang/dartdoc](https://github.com/dart-lang/dartdoc)** · [Print help and version from the standalone dartdoc executable](https://github.com/dart-lang/dartdoc/pull/4336) · [Don't treat static methods as overrides](https://github.com/dart-lang/dartdoc/pull/4350)
 - **[dart-lang/ecosystem](https://github.com/dart-lang/ecosystem)** · [Accept empty check lists in bin/health.dart](https://github.com/dart-lang/ecosystem/pull/486)
@@ -177,4 +177,4 @@ If you're hiring for a mobile team where engineers own features end to end, I'd 
 
 [Email](mailto:uveshmenpur.03@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammaduvesh/) · [Portfolio](https://uveshmenpur-flutter.vercel.app/)
 
-<sub>The numbers & PR list update daily. Last change on <!-- auto:date -->26 Dec 2026<!-- /auto:date -->.</sub>
+<sub>The numbers & PR list update daily. Last change on <!-- auto:date -->27 Dec 2026<!-- /auto:date -->.</sub>
