@@ -18,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - name: Refresh counts, charts & the PR list
+      - name: Refresh the GitHub card
         run: python3 assets/refresh.py
         env:
           GITHUB_TOKEN: ${{ github.token }}

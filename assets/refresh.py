@@ -1,52 +1,49 @@
 #!/usr/bin/env python3
-"""Keeps the README's numbers live. .github/workflows/refresh.yml runs it every morning.
+"""Keeps the README's GitHub card live. .github/workflows/refresh.yml runs it every morning.
 
-It rewrites whatever sits between <!-- auto:NAME --> and <!-- /auto:NAME --> in README.md:
-  numbers-chart, oss-chart   both charts (drawn by charts.py) and their alt text
-  merged-list                every merged upstream PR, by project
-  anchor-*                   Anchor's latest release and its module, test & decision-record counts
-  date                       the last day any of the above changed
+It redraws assets/github-light.svg and github-dark.svg, and rewrites the picture between
+<!-- auto:github-card --> and <!-- /auto:github-card --> in README.md so the alt text matches.
+If those markers are gone, the card was removed on purpose and there is nothing to do.
 
 Run it by hand with:  python3 assets/refresh.py
 It needs a GitHub token in $GITHUB_TOKEN or $GH_TOKEN, or a logged-in `gh`.
 """
-import html
 import json
 import os
 import re
 import subprocess
 import sys
-import tempfile
 import urllib.request
-from datetime import datetime
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
-import charts
-
-README = Path(__file__).resolve().parent.parent / "README.md"
+HERE = Path(__file__).resolve().parent
+README = HERE.parent / "README.md"
 USER = "uveshm003"
-ANCHOR = f"{USER}/anchor-android"
-# "Upstream" means other people's projects, so my own account and orgs don't count.
-MERGED = f"author:{USER} is:pr is:merged -user:{USER} -org:lumaviz"
+CARD = re.compile(r"(<!-- auto:github-card -->)(.*?)(<!-- /auto:github-card -->)", re.S)
+TOP = 4  # languages shown by name; the rest become "Other"
 
-# Anything not listed here is counted as "Other", which always comes last.
-LANGUAGES = {"Dart": "Dart & Flutter", "Kotlin": "Kotlin & Android", "Java": "Kotlin & Android", "Swift": "Swift"}
-
-# PR titles lose their "fix(scope):" or "[package]" prefix on their own.
-# Add a title here only when the cleaned one still reads badly.
-TITLES = {
-    "https://github.com/dart-lang/tools/pull/2735": "Print `||` in `UnionSelector.toString()`",
-}
-
-SEARCH = """
-query($q: String!, $after: String) {
-  search(query: $q, type: ISSUE, first: 100, after: $after) {
-    pageInfo { hasNextPage endCursor }
-    nodes { ... on PullRequest { number title url repository { nameWithOwner url primaryLanguage { name } } } }
+QUERY = """
+query($user: String!, $after: String) {
+  user(login: $user) {
+    createdAt
+    contributionsCollection { contributionCalendar { totalContributions } }
+    repositories(first: 100, after: $after, privacy: PUBLIC, isFork: false, ownerAffiliations: OWNER) {
+      totalCount
+      pageInfo { hasNextPage endCursor }
+      nodes { languages(first: 50) { edges { size node { name } } } }
+    }
   }
 }
 """
+
+# Series colours are checked for contrast and colour-blind separation. Keep their order.
+THEMES = {
+    "light": dict(tile="#f6f8fa", border="#d1d9e0", ink="#1f2328", muted="#59636e",
+                  series=["#008A72", "#2D5BD0", "#B37A00", "#8E3B8A", "#8c959f"]),
+    "dark": dict(tile="#151b23", border="#3d444d", ink="#f0f6fc", muted="#9198a1",
+                 series=["#1FAE91", "#5B8DEF", "#C9902A", "#B76BB3", "#6e7681"]),
+}
+FONT = "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif"
 
 
 def token():
@@ -56,140 +53,104 @@ def token():
     return subprocess.run(["gh", "auth", "token"], check=True, capture_output=True, text=True).stdout.strip()
 
 
-def api(path, body=None):
-    request = urllib.request.Request(
-        "https://api.github.com" + path,
-        data=json.dumps(body).encode() if body else None,
-        headers={
-            "Authorization": f"Bearer {TOKEN}",
-            "Accept": "application/vnd.github+json",
-            "User-Agent": "profile-readme-refresh",
-        },
-    )
-    with urllib.request.urlopen(request, timeout=30) as response:
-        data = json.load(response)
-    if isinstance(data, dict) and data.get("errors"):
-        sys.exit(f"GitHub said: {data['errors']}")
-    return data
-
-
-def merged_prs():
-    prs, after = {}, None
+def fetch(auth):
+    sizes, after = {}, None
     while True:
-        page = api("/graphql", {"query": SEARCH, "variables": {"q": MERGED, "after": after}})["data"]["search"]
-        for pr in page["nodes"]:
-            if pr.get("url"):
-                prs[pr["url"]] = pr
-        if not page["pageInfo"]["hasNextPage"]:
+        request = urllib.request.Request(
+            "https://api.github.com/graphql",
+            data=json.dumps({"query": QUERY, "variables": {"user": USER, "after": after}}).encode(),
+            headers={"Authorization": f"Bearer {auth}", "User-Agent": "profile-readme-refresh"},
+        )
+        with urllib.request.urlopen(request, timeout=30) as response:
+            data = json.load(response)
+        if data.get("errors"):
+            sys.exit(f"GitHub said: {data['errors']}")
+        user = data["data"]["user"]
+        repos = user["repositories"]
+        for repo in repos["nodes"]:
+            for edge in repo["languages"]["edges"]:
+                name = edge["node"]["name"]
+                sizes[name] = sizes.get(name, 0) + edge["size"]
+        if not repos["pageInfo"]["hasNextPage"]:
             break
-        after = page["pageInfo"]["endCursor"]
-    if not prs:
-        sys.exit("The search found no merged PRs, so nothing was changed.")
-    return list(prs.values())
+        after = repos["pageInfo"]["endCursor"]
+    total = user["contributionsCollection"]["contributionCalendar"]["totalContributions"]
+    if not sizes or not total:
+        sys.exit("GitHub returned no languages or contributions, so nothing was changed.")
+    # Rounded down to the last hundred, so the card doesn't change every day.
+    contributions = f"{total // 100 * 100:,}+" if total >= 100 else str(total)
+    return contributions, str(repos["totalCount"]), user["createdAt"][:4], sizes
 
 
-def title(pr):
-    if pr["url"] in TITLES:
-        return TITLES[pr["url"]]
-    raw = re.sub(r"\s*\(#\d+\)$", "", pr["title"].strip())
-    text = re.sub(r"^(?:\[[^\]]+\]\s*|[a-z]+(?:\([^)]*\))?!?:\s*)", "", raw)
-    if text != raw:
-        text = text[:1].upper() + text[1:]
-    parts = text.split("`")
-    parts[::2] = [p.replace("<", "&lt;") for p in parts[::2]]
-    return "`".join(parts)
+def split(sizes):
+    total = sum(sizes.values())
+    ranked = sorted(sizes.items(), key=lambda kv: (-kv[1], kv[0]))
+    parts = [(name, size / total) for name, size in ranked[:TOP]]
+    rest = sum(size for _, size in ranked[TOP:]) / total
+    return parts + ([("Other", rest)] if rest else [])
 
 
-def merged_list(prs):
-    by_project = {}
-    for pr in prs:
-        by_project.setdefault(pr["repository"]["nameWithOwner"], []).append(pr)
-    lines = []
-    for name in sorted(by_project, key=str.lower):
-        items = sorted(by_project[name], key=lambda pr: pr["number"])
-        links = " · ".join(f"[{title(pr)}]({pr['url']})" for pr in items)
-        lines.append(f"- **[{name}]({items[0]['repository']['url']})** · {links}")
-    return "\n\n" + "\n".join(lines) + "\n\n"
+def width(text, size):
+    return len(text) * size * 0.54  # rough, for layout only
 
 
-def languages(prs):
-    counts = {}
-    for pr in prs:
-        language = (pr["repository"]["primaryLanguage"] or {}).get("name")
-        group = LANGUAGES.get(language, "Other")
-        counts[group] = counts.get(group, 0) + 1
-    parts = sorted(counts.items(), key=lambda kv: (kv[0] == "Other", -kv[1], kv[0]))
-    if len(parts) > charts.SERIES:
-        keep = parts[: charts.SERIES - 1]
-        parts = keep + [("Other", sum(n for _, n in parts[charts.SERIES - 1:]))]
-    return parts
+def text(x, y, size, fill, value, weight=400):
+    return f'<text x="{x:.0f}" y="{y}" font-size="{size}" font-weight="{weight}" fill="{fill}">{value}</text>\n'
 
 
-def picture(stem, alt):
+def card(theme, stats, parts, alt):
+    out = [f'<rect x="1" y="1" width="718" height="150" rx="10" fill="{theme["tile"]}" stroke="{theme["border"]}"/>\n']
+    x = 28
+    for value, label in stats:
+        out.append(text(x, 46, 26, theme["ink"], value, 600))
+        x += width(value, 26) + 12
+        out.append(text(x, 45, 16, theme["muted"], label))
+        x += width(label, 16) + 24
+    x, usable = 28.0, 664 - 2 * (len(parts) - 1)
+    for colour, (_, share) in zip(theme["series"], parts):
+        out.append(f'<rect x="{x:.1f}" y="72" width="{usable * share:.1f}" height="14" rx="3" fill="{colour}"/>\n')
+        x += usable * share + 2
+    x = 28
+    for colour, (name, share) in zip(theme["series"], parts):
+        label = f"{name} {share:.0%}"
+        out.append(f'<rect x="{x:.0f}" y="110" width="12" height="12" rx="3" fill="{colour}"/>\n')
+        out.append(text(x + 18, 121, 16, theme["ink"], label))
+        x += 18 + width(label, 16) + 24
     return (
-        "\n<picture>\n"
-        f'  <source media="(prefers-color-scheme: dark)" srcset="assets/{stem}-dark.svg" />\n'
-        f'  <img src="assets/{stem}-light.svg" alt="{html.escape(alt)}" />\n'
-        "</picture>\n"
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="720" height="152" viewBox="0 0 720 152" '
+        f'role="img" aria-label="{alt}" font-family="{FONT}">\n<title>{alt}</title>\n{"".join(out)}</svg>\n'
     )
 
 
-def anchor():
-    release = next(r for r in api(f"/repos/{ANCHOR}/releases?per_page=10") if not r["draft"])
-    with tempfile.TemporaryDirectory() as tmp:
-        subprocess.run(
-            ["git", "clone", "--quiet", "--depth", "1", f"https://github.com/{ANCHOR}.git", tmp], check=True
-        )
-        root = Path(tmp)
-        modules = len(re.findall(r'^include\(":', (root / "settings.gradle.kts").read_text(), re.M))
-        tests = sum(
-            len(re.findall(r"^\s*@Test\b", path.read_text(errors="ignore"), re.M)) for path in root.rglob("*.kt")
-        )
-        decisions = len(list((root / "docs" / "adr").glob("[0-9][0-9][0-9][0-9]-*.md")))
-    tag = f"[{release['tag_name']}]({release['html_url']})"
-    return {
-        "anchor-release": tag + (" (pre-release)" if release["prerelease"] else ""),
-        "anchor-modules": str(modules),
-        "anchor-tests": f"{tests // 10 * 10}+",
-        "anchor-adrs": f"[{decisions} decision records](https://github.com/{ANCHOR}/tree/main/docs/adr)",
-    }
-
-
-def put(text, name, value):
-    marker = re.compile(rf"(<!-- auto:{name} -->)(.*?)(<!-- /auto:{name} -->)", re.S)
-    if not marker.search(text):
-        sys.exit(f"README.md lost its auto:{name} markers.")
-    return marker.sub(lambda m: m.group(1) + value + m.group(3), text, count=1)
+def write(path, content):
+    if path.exists() and path.read_text() == content:
+        return False
+    path.write_text(content)
+    return True
 
 
 def main():
-    prs = merged_prs()
-    projects = len({pr["repository"]["nameWithOwner"] for pr in prs})
-    parts = languages(prs)
-    last = (str(len(prs)), "PRs merged upstream", f"{projects} projects, every one public")
-    charts_changed = charts.write(charts.WORK + [last], parts)
+    readme = README.read_text()
+    if not CARD.search(readme):
+        print("README.md has no GitHub card, so there is nothing to refresh.")
+        return
+    contributions, repos, joined, sizes = fetch(token())
+    parts = split(sizes)
+    alt = (
+        f"{contributions} contributions in the last year, {repos} public repositories, on GitHub since {joined}. "
+        "Languages in public repositories: " + ", ".join(f"{name} {share:.0%}" for name, share in parts) + "."
+    )
+    stats = [(contributions, "contributions in a year"), (repos, "public repos"), (joined, "joined GitHub")]
+    changed = [write(HERE / f"github-{mode}.svg", card(theme, stats, parts, alt)) for mode, theme in THEMES.items()]
+    picture = (
+        '<picture>\n'
+        '    <source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg" />\n'
+        f'    <img width="620" src="assets/github-light.svg" alt="{alt}" />\n'
+        '  </picture>'
+    )
+    changed.append(write(README, CARD.sub(lambda m: m.group(1) + picture + m.group(3), readme, count=1)))
+    print("Updated the GitHub card." if any(changed) else "Nothing changed.")
 
-    split_alt = ", ".join(f"{name.replace('&', 'and')} {n}" for name, n in parts)
-    updates = {
-        "numbers-chart": picture("numbers", f"{charts.WORK_ALT} {len(prs)} PRs merged upstream across {projects} projects."),
-        "oss-chart": picture("oss", f"Merged upstream PRs by language: {split_alt}. {len(prs)} in total."),
-        "merged-list": merged_list(prs),
-        **anchor(),
-    }
-    before = README.read_text()
-    after = before
-    for name, value in updates.items():
-        after = put(after, name, value)
-    if after != before or charts_changed:
-        today = datetime.now(ZoneInfo("Asia/Kolkata"))
-        after = put(after, "date", f"{today.day} {today:%b %Y}")
-        README.write_text(after)
-        print(f"Updated: {len(prs)} merged PRs across {projects} projects.")
-    else:
-        print("Nothing changed.")
-
-
-TOKEN = token()
 
 if __name__ == "__main__":
     main()
