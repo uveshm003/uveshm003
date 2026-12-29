@@ -50,7 +50,7 @@ I try to contribute to some of the widely known Flutter and Android projects, su
 
 | Project | Description | Built with |
 | --- | --- | --- |
-| **[SpeakUp](https://github.com/uveshm003/speakup)** | An app for practising spoken English. Pick a topic card, read a short guide with useful vocabulary, speak against a timer and keep a daily streak. Works fully offline on mobile, desktop and web | Flutter, BLoC, ObjectBox, Hive |
+| **[SpeakUp](https://github.com/uveshm003/speakup)** | An app for practising spoken English. Pick a topic card, read a short guide with useful vocabulary, speak against a timer and keep a daily streak. Works fully offline on mobile and desktop | Flutter, BLoC, ObjectBox, Hive |
 | **[QuickServe](https://github.com/uveshm003/quickserve)** | A home-services booking app for cleaning, repairs and similar work. Customers log in with an OTP, choose a service, pay online and manage their bookings. I built the Flutter app in a team of three | Flutter, Firebase, Razorpay |
 | **[Mosaic](https://github.com/uveshm003/mosaic)** | The platform behind [my portfolio](https://uveshmenpur-flutter.vercel.app/). All my portfolio sites are edited from one CMS, then tested and published automatically | TypeScript, Next.js, Payload CMS |
 
