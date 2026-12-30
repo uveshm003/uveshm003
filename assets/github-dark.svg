@@ -7,11 +7,11 @@
 <text x="387" y="45" font-size="16" font-weight="400" fill="#9198a1">public repos</text>
 <text x="515" y="46" font-size="26" font-weight="600" fill="#f0f6fc">2022</text>
 <text x="583" y="45" font-size="16" font-weight="400" fill="#9198a1">joined GitHub</text>
-<rect x="28.0" y="72" width="401.0" height="14" rx="3" fill="#1FAE91"/>
-<rect x="431.0" y="72" width="92.8" height="14" rx="3" fill="#5B8DEF"/>
-<rect x="525.8" y="72" width="74.3" height="14" rx="3" fill="#C9902A"/>
-<rect x="602.1" y="72" width="28.0" height="14" rx="3" fill="#B76BB3"/>
-<rect x="632.2" y="72" width="59.8" height="14" rx="3" fill="#6e7681"/>
+<rect x="28.0" y="72" width="400.8" height="14" rx="3" fill="#1FAE91"/>
+<rect x="430.8" y="72" width="92.8" height="14" rx="3" fill="#5B8DEF"/>
+<rect x="525.6" y="72" width="75.1" height="14" rx="3" fill="#C9902A"/>
+<rect x="602.7" y="72" width="28.0" height="14" rx="3" fill="#B76BB3"/>
+<rect x="632.7" y="72" width="59.3" height="14" rx="3" fill="#6e7681"/>
 <rect x="28" y="110" width="12" height="12" rx="3" fill="#1FAE91"/>
 <text x="46" y="121" font-size="16" font-weight="400" fill="#f0f6fc">Dart 61%</text>
 <rect x="139" y="110" width="12" height="12" rx="3" fill="#5B8DEF"/>
