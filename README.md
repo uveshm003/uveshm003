@@ -104,7 +104,7 @@ Currently exploring backend technologies to move towards full-stack development.
 <p>
   <!-- auto:github-card --><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg" />
-    <img width="620" src="assets/github-light.svg" alt="1,500+ contributions in the last year, 25 public repositories, on GitHub since 2022. Languages in public repositories: Dart 61%, Kotlin 14%, TypeScript 11%, Java 4%, Other 9%." />
+    <img width="620" src="assets/github-light.svg" alt="1,500+ contributions in the last year, 25 public repositories, on GitHub since 2022. Languages in public repositories: Dart 60%, Kotlin 15%, TypeScript 12%, Java 4%, Other 9%." />
   </picture><!-- /auto:github-card -->
 </p>
 <!-- /github card -->
